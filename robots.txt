@@ -4,6 +4,7 @@ Allow: /
 
 # Block bots from accessing administrative, login, or private folders (if applicable later)
 Disallow: /admin/
+Disallow: /seo-admin/
 Disallow: /login/
 Disallow: /private/
 
