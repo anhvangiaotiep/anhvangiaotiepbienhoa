@@ -1,25 +1,11 @@
 
-# ==========================================
-# ANH VAN GIAO TIEP BIEN HOA
-# Cloudflare Pages Configuration
-# ==========================================
-
-name = "anhvangiaotiepbienhoa"
+name = "tienganhgiaotiepbienhoa"
 
 compatibility_date = "2026-11-30"
 
-pages_build_output_dir = "./dist"
-
-# ==========================================
-# D1 DATABASE
-# ==========================================
+pages_build_output_dir = "."
 
 [[d1_databases]]
 binding = "DB"
 database_name = "seo-manager"
 database_id = "0ca5f3f5-e26f-4518-a26b-40264133e9f0"
-
-# ==========================================
-# WORKERS AI
-# Configure binding AI in Cloudflare Dashboard
-# ==========================================
