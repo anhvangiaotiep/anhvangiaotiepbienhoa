@@ -11,6 +11,6 @@ pages_build_output_dir = "./dist"
 [[d1_databases]]
 binding = "DB"
 database_name = "seo-manager"
-database_id = "THAY_DATABASE_ID_THAT_CUA_BAN"
+database_id = "0ca5f3f5-e26f-4518-a26b-40264133e9f0"
 
 # Workers AI binding is configured in Cloudflare Dashboard
