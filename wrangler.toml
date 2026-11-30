@@ -1,12 +1,18 @@
-# Cloudflare Pages project bindings.
-# Replace database_id after creating a D1 database and binding it as DB.
-name = "anhvangiaotiepbienhoa"
-compatibility_date = "2026-11-22"
-pages_build_output_dir = "./dist"
 
+# Cloudflare Workers configuration
+
+name = "tienganhgiaotiepbienhoa"
+
+main = "src/index.ts"
+
+compatibility_date = "2026-11-30"
+
+# Static assets configuration
+[assets]
+directory = "./dist"
+
+# D1 Database binding
 [[d1_databases]]
 binding = "DB"
 database_name = "seo-manager"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
-
-# Configure the Pages Workers AI binding named AI in Cloudflare Dashboard.
+database_id = "THAY_DATABASE_ID_THAT_CUA_BAN_VAO_DAY"
