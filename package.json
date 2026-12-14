@@ -1,8 +1,0 @@
-{
-  "name": "anhvangiaotiepbienhoa",
-  "private": true,
-  "scripts": {
-    "dev": "wrangler pages dev",
-    "db:migrate": "wrangler d1 migrations apply seo-manager --remote"
-  }
-}
