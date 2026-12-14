@@ -1,0 +1,16 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Danh sách đăng ký</title>
+<style>:root{color-scheme:light dark}body{font:16px system-ui;max-width:700px;margin:auto;padding:16px}input,button{font:inherit;padding:10px}li{margin:12px 0;overflow-wrap:anywhere}</style>
+<h1>Đăng ký tư vấn</h1><input id="p" type="password" placeholder="Mật khẩu quản trị"> <button id="b">Xem</button><p id="m"></p><ul id="l"></ul>
+<script>
+b.onclick = async () => {
+  l.replaceChildren(); m.textContent = "Đang tải…";
+  const r = await fetch("/api/leads", { headers: { authorization: "Bearer " + encodeURIComponent(p.value) } });
+  if (!r.ok) return void (m.textContent = r.status === 401 ? "Sai mật khẩu." : "Lỗi máy chủ.");
+  const rows = await r.json(); m.textContent = rows.length + " đăng ký";
+  for (const x of rows) {
+    const li = document.createElement("li");
+    li.textContent = [x.created_at + " UTC", x.name, x.phone, x.course, x.note].filter(Boolean).join(" · ");
+    l.append(li);
+  }
+};
+</script></html>
