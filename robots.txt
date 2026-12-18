@@ -1,12 +1,80 @@
-# Allow all search engine bots to crawl the entire website
+# Cho phép mọi công cụ tìm kiếm, trình thu thập AI và người dùng truy cập toàn bộ website
 User-agent: *
 Allow: /
 
-# Block bots from accessing administrative, login, or private folders (if applicable later)
-Disallow: /admin/
-Disallow: /seo-admin/
-Disallow: /login/
-Disallow: /private/
+User-agent: Googlebot
+Allow: /
 
-# Explicitly declare the path to your official Sitemap
+User-agent: Bingbot
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: Diffbot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
 Sitemap: https://anhvangiaotiepbienhoa.pages.dev/sitemap.xml
