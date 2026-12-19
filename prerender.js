@@ -9,15 +9,15 @@
  * bên dưới và ghi lại vào index.html, nằm giữa 2 dấu <!--ssr--> … <!--/ssr-->.
  * Khi trình duyệt tải trang, JS vẫn chạy và dựng lại đúng nội dung đó (gắn sự kiện, không nhân đôi).
  *
- * Dùng:   cd tools && npm install && npm run prerender     (ghi đè index.html)
- *         npm run check                                    (chỉ kiểm tra, không ghi; exit 1 nếu lệch)
+ * Dùng tại thư mục gốc dự án: npm ci && npm run prerender
+ * Kiểm tra mà không ghi: npm run check (exit 1 nếu nội dung cần cập nhật)
  * Chạy lại mỗi khi sửa library.js, grammar-test.js, fun.js, encyclopedia.js hoặc khung HTML.
  */
 const fs = require('fs');
 const path = require('path');
 const { JSDOM, ResourceLoader, VirtualConsole } = require('jsdom');
 
-const ROOT = path.resolve(__dirname, '..');
+const ROOT = __dirname;
 const INDEX = path.join(ROOT, 'index.html');
 const ORIGIN = 'https://anhvangiaotiepbienhoa.pages.dev';
 const CHECK = process.argv.includes('--check');
