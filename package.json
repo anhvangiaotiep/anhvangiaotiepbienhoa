@@ -1,0 +1,7 @@
+{
+  "name": "binec-prerender",
+  "private": true,
+  "description": "Dựng sẵn (prerender) nội dung do JavaScript tạo ra vào index.html để Google đọc được.",
+  "scripts": { "prerender": "node prerender.js", "check": "node prerender.js --check" },
+  "devDependencies": { "jsdom": "^26.1.0" }
+}
