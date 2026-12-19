@@ -72,7 +72,7 @@
  let page=0,activeCat='';
  const pageSize=9;
  const categories=['😂 Chuyện hài','📝 Thơ & vần điệu','📖 Đoạn văn ngắn','🎵 Bài hát mini','💡 Danh ngôn & châm ngôn'];
- categories.forEach(c=>{let op=document.createElement('option');op.value=c;op.textContent=c;$fun('funCategory').appendChild(op)});
+ while($fun('funCategory').options.length>1)$fun('funCategory').remove(1);categories.forEach(c=>{let op=document.createElement('option');op.value=c;op.textContent=c;$fun('funCategory').appendChild(op)});
  function filtered(){
   const q=$fun('funSearch').value.toLowerCase().trim(),cat=$fun('funCategory').value,view=$fun('funView').value;
   return funData.filter(x=>(!cat||x.cat===cat)&&(!activeCat||x.cat===activeCat)&&(view!=='saved'||saved.has(x.id))&&(!q||[x.title,x.en,x.vi,x.vocab,x.lesson].join(' ').toLowerCase().includes(q)));
@@ -96,7 +96,7 @@
  $fun('funView').addEventListener('change',()=>{page=0;render()});
  document.querySelectorAll('.fun-tab').forEach(b=>b.addEventListener('click',()=>{activeCat=b.dataset.cat;$fun('funCategory').value='';$fun('funView').value='all';document.querySelectorAll('.fun-tab').forEach(x=>x.classList.toggle('active',x===b));page=0;render()}));
  $fun('funPrev').onclick=()=>{page--;render()};$fun('funNext').onclick=()=>{page++;render()};
- function randomItem(){let x=funData[Math.floor(Math.random()*funData.length)];$fun('funDailyText').innerHTML=`<b>${escFun(x.title)}</b><br>${escFun(x.en.replace(/\n/g,' · '))}`;speak(x.en)}
+ function randomItem(shouldSpeak){let x=funData[Math.floor(Math.random()*funData.length)];$fun('funDailyText').innerHTML=`<b>${escFun(x.title)}</b><br>${escFun(x.en.replace(/\n/g,' · '))}`;if(shouldSpeak)speak(x.en)}
  $fun('funRandom').onclick=()=>randomItem(true);
  randomItem(false);render();
 })();

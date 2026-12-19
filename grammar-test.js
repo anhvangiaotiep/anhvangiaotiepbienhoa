@@ -19,7 +19,7 @@ $('structureSearch').addEventListener('input',()=>{structureVisible=18;renderStr
 $('structurePage').addEventListener('change',()=>{structureVisible=25;renderStructures()});
 $('structureMore').onclick=()=>{structureVisible+=18;renderStructures()};renderStructures();
 // 12 tense practice
-tenseMeta.forEach((t,i)=>{let o=document.createElement('option');o.value=i;o.textContent=`${i+1}. ${t[0]} — ${t[1]}`;$('tenseSelect').appendChild(o)});
+$('tenseSelect').innerHTML='';tenseMeta.forEach((t,i)=>{let o=document.createElement('option');o.value=i;o.textContent=`${i+1}. ${t[0]} — ${t[1]}`;$('tenseSelect').appendChild(o)});
 let tensePool=[],tenseAt=0,tenseScore=0,tenseLocked=false;
 function beginTense(){
  let id=Number($('tenseSelect').value),t=tenseMeta[id];tensePool=tenseQuestions.filter(x=>x.tense===id);tenseAt=0;tenseScore=0;tenseLocked=false;
@@ -64,7 +64,7 @@ $('levelSubmit').onclick=()=>{
  $('levelResult').scrollIntoView({behavior:'smooth',block:'nearest'});$('levelRetry').onclick=()=>{levelAnswers=Array(50).fill(null);levelAt=0;renderLevel();$('levelResult').innerHTML=''};
 };renderLevel();
 // 100 searchable articles
-const cats=[...new Set(articleData.map(x=>x.category))];cats.forEach(c=>{let o=document.createElement('option');o.value=c;o.textContent=c;$('articleCategory').appendChild(o)});
+const cats=[...new Set(articleData.map(x=>x.category))];while($('articleCategory').options.length>1)$('articleCategory').remove(1);cats.forEach(c=>{let o=document.createElement('option');o.value=c;o.textContent=c;$('articleCategory').appendChild(o)});
 let articlePage=0;
 function renderArticles(){
  let q=$('articleSearch').value.toLowerCase().trim(),cat=$('articleCategory').value;
