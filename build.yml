@@ -1,0 +1,53 @@
+# Tự động dựng website mỗi khi bạn đẩy mã lên nhánh main.
+# Quy trình: cài thư viện → tạo bài viết hằng ngày → dựng 140+ trang → prerender → commit kết quả.
+# Cloudflare Pages (đã nối với repo này) sẽ tự triển khai khi có commit mới, không cần khóa bí mật nào.
+name: Build website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:        # cho phép bấm chạy tay ở tab Actions
+
+permissions:
+  contents: write           # để workflow commit các trang đã dựng
+
+concurrency:
+  group: build-website
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Cài thư viện
+        run: npm ci
+
+      - name: Dựng website (bài viết + trang + prerender)
+        run: npm run build:all
+
+      - name: Kiểm tra nội dung prerender khớp với JavaScript
+        run: npm run check
+
+      - name: Commit các trang đã dựng
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Không có thay đổi mới."
+          else
+            git commit -m "build: cập nhật website tự động"
+            git push
+          fi
