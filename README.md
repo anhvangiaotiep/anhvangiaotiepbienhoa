@@ -1,14 +1,51 @@
-Trung Tâm Tiếng Anh Giao Tiếp Biên HòaUnlock Your English, Unlock Your Future.Học tiếng Anh để sử dụng trong thực tế – Xây dựng nền tảng, cải thiện phản xạ nghe – nói và tự tin giao tiếp trong cuộc sống cũng như công việc.🌐 Đây là trang của Trung Tâm Anh Văn Giao Tiếp Biên Hòa (Biên Hòa, Đồng Nai).Trang web chính thức: https://anhvangiaotiepbienhoa.pages.dev/ Kênh thông tin (Violet): https://anhvangiaotiepobienhoa.violet.vn/🎯 Định Hướng & Giá Trị Đào TạoBiên Hòa và Đồng Nai là khu vực có môi trường học tập, sản xuất, kinh doanh và dịch vụ năng động. Trung tâm hướng đến việc giúp người học từng bước vượt qua rào cản ngoại ngữ thông qua phương pháp thực hành sát với nhu cầu thực tế:Học theo mục tiêu: Nội dung được định hướng bám sát trình độ và nhu cầu sử dụng của từng học viên.Ưu tiên giao tiếp: Chú trọng luyện phát âm, phản xạ nghe – nói và thực hành hội thoại theo tình huống.Ứng dụng công việc: Rèn luyện các mẫu câu, tình huống giao tiếp phục vụ trực tiếp cho môi trường làm việc.Lộ trình 4 bước rõ ràng: Xác định nhu cầu $\rightarrow$ Củng cố nền tảng $\rightarrow$ Thực hành giao tiếp $\rightarrow$ Ứng dụng thực tế.📚 Các Chương Trình Đào TạoTrung tâm cung cấp đa dạng các khóa học phù hợp cho người mất gốc, học sinh – sinh viên, người đi làm và những ai cần tiếng Anh cho mục đích cụ thể:🌱 Tiếng Anh giao tiếp căn bản: Dành cho người mất gốc, củng cố phát âm, từ vựng và mẫu câu thiết yếu.💬 Giao tiếp nâng cao: Mở rộng vốn diễn đạt, tăng phản xạ nghe – nói trong nhiều tình huống thực tế.💼 Tiếng Anh cho người đi làm: Thực hành trao đổi với đồng nghiệp, cấp trên, khách hàng; họp, báo cáo và gọi điện.📊 Tiếng Anh thương mại: Viết email, thuyết trình, đàm phán trong môi trường kinh doanh.🏭 Tiếng Anh chuyên ngành: Định hướng theo lĩnh vực QA/QC, sản xuất, kỹ thuật, kế toán, nhân sự, Sales, nhà hàng – khách sạn.✈️ Tiếng Anh du lịch & xuất cảnh: Giao tiếp tại sân bay, khách sạn, nhà hàng, mua sắm và hỏi đường.🎤 Tiếng Anh phỏng vấn xin việc: Giới thiệu bản thân, trình bày kinh nghiệm và trả lời câu hỏi tuyển dụng.💅 Tiếng Anh chuyên ngành Nails: Từ vựng và mẫu câu tư vấn dịch vụ, chăm sóc khách hàng tại salon.👤 Lớp học 1 kèm 1: Cá nhân hóa nội dung và thời gian học theo mục tiêu riêng của học viên.📂 Cấu Trúc Mã NguồnKho lưu trữ bao gồm các tệp tĩnh được tối ưu hóa cho tốc độ tải trang và SEO:index.html: Giao diện trang chủ (HTML5, CSS3 responsive, JavaScript thuần và dữ liệu có cấu trúc Schema.org).favicon.svg: Biểu tượng nhận diện thương hiệu của trang web.site.webmanifest: Tệp cấu hình hỗ trợ hiển thị ứng dụng web (PWA).robots.txt & sitemap.xml: Tệp hỗ trợ công cụ tìm kiếm (Google) thu thập dữ liệu và lập chỉ mục.📞 Thông Tin Liên Hệ & Tư VấnQuý học viên có nhu cầu tìm hiểu về lộ trình, lịch học và học phí vui lòng liên hệ trực tiếp:Người phụ trách: Thầy TrầnHotline / Zalo: 0903 774 745Email: thandongtre@gmail.comĐịa chỉ: 19/6 Đường Thầy Trần, KP6, phường Long Bình, Biên Hòa, Đồng Nai (Vui lòng liên hệ xác nhận trước khi đến).
+# Tiếng Anh Giao Tiếp Biên Hòa (BINEC) — website nhiều trang
 
+Mỗi **tab = một đường dẫn riêng** với `title`, `description`, `keywords`, hashtag, canonical, Open Graph và JSON-LD riêng.
+**Tất cả tệp nằm ở thư mục gốc** (chỉ riêng `.github/workflows/build.yml` phải nằm trong thư mục `.github` theo quy định của GitHub).
 
-Prerender (SEO): Nội dung do JS tạo ra (khóa học, thư viện, flashcards, quiz, cấu trúc câu, Góc tiếng Anh, Fun Zone, Encyclopedia) được dựng sẵn vào index.html, nằm giữa <!--ssr--> và <!--/ssr-->. Sau khi sửa library.js, grammar-test.js, fun.js, encyclopedia.js hoặc khung HTML, chạy: npm ci && npm run prerender. Kiểm tra mà không ghi: npm run check.
+## Tự động chạy trên GitHub
+Mỗi lần bạn đẩy mã (hoặc sửa tệp trực tiếp trên GitHub) lên nhánh `main`, GitHub Actions tự động:
+1. cài thư viện (`npm ci`),
+2. tạo bài viết hằng ngày từ `bai-viet.txt`,
+3. dựng 140 trang + `sitemap.xml` + `llms.txt` + `_redirects`,
+4. prerender nội dung do JavaScript tạo ra,
+5. commit kết quả vào repo.
 
+Cloudflare Pages (đã nối với repo) thấy commit mới và tự triển khai. Không cần thêm khóa bí mật nào.
 
-## SEO / AI Search checklist
+**Thiết lập một lần:** vào *Settings → Actions → General → Workflow permissions* và chọn **Read and write permissions**.
+Có thể bấm chạy tay ở tab *Actions → Build website → Run workflow*.
 
-- `robots.txt` cho phép các crawler tìm kiếm được khai báo.
-- `sitemap.xml` liệt kê các URL chuẩn đang xuất bản; cập nhật khi thêm/xóa trang.
-- `llms.txt` là tài liệu tham khảo bổ trợ, không phải yếu tố xếp hạng hay bảo đảm được AI trích dẫn.
-- `index.html` có metadata, canonical và JSON-LD.
-- Nội dung chính do JavaScript tạo được prerender vào HTML để crawler đọc được.
-- Sau khi thay đổi các tệp JavaScript sinh nội dung, chạy `npm ci` (lần đầu) và `npm run prerender`, sau đó kiểm tra bằng `npm run check`.
+## Các loại trang
+| Loại trang | Đường dẫn | Số trang |
+|---|---|---|
+| Tab chính | `/`, `/khoa-hoc`, `/thay-tran`, `/danh-gia`, `/thu-vien-hoc`, `/bach-khoa-tieng-anh`, `/flashcards`, `/quiz`, `/ngu-phap-12-thi`, `/kiem-tra-trinh-do`, `/goc-tieng-anh`, `/tieng-anh-vui-nhon`, `/bai-viet`, `/hoi-dap`, `/lien-he` | 15 |
+| Từng khóa học | `/khoa-hoc-<tên-khóa>` | 16 |
+| Từng chuyên mục thư viện | `/thu-vien-hoc-<chuyên-mục>` | 10 |
+| Từng bài Góc tiếng Anh | `/goc-tieng-anh-<tên-bài>` | 100 |
+| Bài viết hằng ngày | `/bv-YYYY-MM-DD-<tên-bài>` | theo `bai-viet.txt` |
+
+Đường dẫn cũ dạng thư mục (`/khoa-hoc/<tên>`) được chuyển hướng 301 sang dạng mới bằng `_redirects`.
+
+## Sửa SEO của một tab
+Sửa `title`, `description`, `keywords`, `hashtags`, `h1`, `intro` trong **`site.config.js`** rồi commit. GitHub tự dựng lại.
+Muốn chạy thử trên máy: `npm ci` rồi `npm run build:all`.
+
+## Các tệp nguồn (sửa tay) và tệp tự sinh (đừng sửa)
+| Sửa tay | Vai trò |
+|---|---|
+| `site.config.js` | cấu hình SEO, đường dẫn, hashtag từng tab |
+| `phan-*.html` | khung nội dung từng khối (hero, khóa học, quiz, FAQ, chân trang…) |
+| `styles.css` | giao diện chung |
+| `*-data.js` | dữ liệu khóa học, thư viện, bài viết |
+| `courses.js`, `library.js`, `flashcards.js`, `quiz.js`, `grammar.js`, `level.js`, `articles.js`, `fun.js`, `encyclopedia.js`, `common.js`, `slug.js` | mã chạy theo từng trang |
+| `bai-viet.txt` | bài viết hằng ngày |
+| `build.js`, `prerender.js`, `build_posts.py` | trình dựng |
+
+Tự sinh: mọi `*.html` ở gốc (trừ `phan-*.html`, `404.html`, các tệp xác minh), `site.css`, `sitemap.xml`, `llms.txt`, `_redirects`, `build-manifest.json`. Các tệp `phan-*` được gắn `noindex` trong `_headers`.
+
+## Thêm một bài viết hằng ngày
+Thêm khối bài vào `bai-viet.txt` (định dạng xem đầu `build_posts.py`) rồi commit.
+
+## Thêm / đổi một tab
+Thêm một mục vào `pages` trong `site.config.js` (và `phan-<tên>.html` nếu là nội dung mới) rồi commit.

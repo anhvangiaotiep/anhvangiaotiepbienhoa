@@ -1,5 +1,14 @@
 # Nhật ký tối ưu SEO/AEO – Anh Văn Giao Tiếp Biên Hòa
 
+## 2026-12-20 — Tách website thành nhiều trang
+- Mỗi tab có đường dẫn, title, description, keywords, hashtag, canonical, Open Graph, Twitter Card, breadcrumb và JSON-LD riêng (cấu hình trong `src/site.config.js`).
+- Thêm trang riêng cho 16 khóa học, 10 chuyên mục thư viện và 100 bài Góc tiếng Anh (tổng 140 trang được sinh tự động).
+- Menu dùng liên kết thật thay cho neo `#...`; footer, nút CTA và `llms.txt` cập nhật theo URL mới.
+- `sitemap.xml` liệt kê toàn bộ URL; JS tách theo trang (`js/`), CSS dùng chung `css/site.css`.
+- Toàn bộ tệp nằm ở thư mục gốc; đường dẫn con dạng phẳng (`/khoa-hoc-<tên>`), đường dẫn cũ được 301.
+- GitHub Actions (`.github/workflows/build.yml`) tự dựng và commit website mỗi lần đẩy mã; `lastmod` trong sitemap chỉ đổi khi nội dung trang đổi.
+- Flashcards có ô chọn chủ đề riêng vì không còn chung trang với thư viện.
+
 ## Đã chỉnh sửa
 - Tối ưu title, meta description (rút gọn), robots meta, Open Graph và Twitter Card cho trang chủ.
 - Bổ sung `areaServed`, `knowsAbout`, `sameAs` và `contactPoint` vào JSON-LD hiện có; giữ nguyên các thông tin doanh nghiệp đã có trong website.
