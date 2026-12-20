@@ -12,3 +12,12 @@
 
 /*.svg
   Cache-Control: public, max-age=604800
+
+/*.css
+  Cache-Control: public, max-age=86400
+
+/phan-*
+  X-Robots-Tag: noindex, nofollow
+
+/build-manifest.json
+  X-Robots-Tag: noindex, nofollow

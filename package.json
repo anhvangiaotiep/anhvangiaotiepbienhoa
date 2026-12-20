@@ -1,7 +1,13 @@
 {
-  "name": "binec-prerender",
+  "name": "binec-site",
   "private": true,
-  "description": "Dựng sẵn (prerender) nội dung do JavaScript tạo ra vào index.html để Google đọc được.",
-  "scripts": { "prerender": "node prerender.js", "check": "node prerender.js --check" },
+  "description": "Website nhiều trang: mỗi tab có đường dẫn, title, description, keywords và hashtag riêng. Cấu hình ở site.config.js.",
+  "scripts": {
+    "posts": "python3 build_posts.py",
+    "build": "node build.js",
+    "prerender": "node prerender.js",
+    "build:all": "python3 build_posts.py && node build.js && node prerender.js",
+    "check": "node prerender.js --check"
+  },
   "devDependencies": { "jsdom": "^26.1.0" }
 }

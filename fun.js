@@ -1,5 +1,5 @@
 
-(()=>{
+(()=>{if(!document.getElementById('funGrid'))return;
  const $fun=id=>document.getElementById(id);
  const escFun=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const people=['Mia','Tom','Ben','Lucy','Sam','Anna','Leo','Nina','Jack','Lily'];

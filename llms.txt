@@ -1,29 +1,61 @@
 # Anh Văn Giao Tiếp Biên Hòa (BINEC)
 
-> Website đào tạo tiếng Anh giao tiếp tại Biên Hòa, Đồng Nai. Nội dung hướng đến người mất gốc, người đi làm và người cần sử dụng tiếng Anh trong đời sống, học tập và công việc.
+> Website đào tạo tiếng Anh giao tiếp tại Biên Hòa, Đồng Nai. Nội dung hướng đến người mất gốc, người đi làm và người cần dùng tiếng Anh trong đời sống, học tập và công việc.
 
-## Website
-- Trang chủ: https://anhvangiaotiepbienhoa.pages.dev/
-- Chương trình đào tạo: https://anhvangiaotiepbienhoa.pages.dev/#courses
-- Hồ sơ giảng viên – Thầy Trần: https://anhvangiaotiepbienhoa.pages.dev/#teacher
-- Thư viện học tập: https://anhvangiaotiepbienhoa.pages.dev/#library
-- Câu hỏi thường gặp: https://anhvangiaotiepbienhoa.pages.dev/#faq
-- Liên hệ: https://anhvangiaotiepbienhoa.pages.dev/#contact
-- Bài viết: https://anhvangiaotiepbienhoa.pages.dev/bai-viet
-- Bài học mẫu câu “Could you say that again, please?”: https://anhvangiaotiepbienhoa.pages.dev/bv-2026-12-14-bai-viet-dau-tien-mau-cau-could-you-say-that-again-please
+## Các trang chính
+- Trang chủ: https://anhvangiaotiepbienhoa.pages.dev/ — Giới thiệu trung tâm và lộ trình học.
+- Khóa học: https://anhvangiaotiepbienhoa.pages.dev/khoa-hoc — 16 chương trình theo mục tiêu thực tế.
+- Thầy Trần: https://anhvangiaotiepbienhoa.pages.dev/thay-tran — Hồ sơ, kinh nghiệm và phương pháp giảng dạy.
+- Đánh giá: https://anhvangiaotiepbienhoa.pages.dev/danh-gia — Đánh giá thật trên Google Maps.
+- Thư viện học: https://anhvangiaotiepbienhoa.pages.dev/thu-vien-hoc — 500 mẫu câu và từ vựng, 10 chuyên mục.
+- Open English Encyclopedia: https://anhvangiaotiepbienhoa.pages.dev/bach-khoa-tieng-anh — 600 bài học theo CEFR, miễn phí.
+- Flashcards: https://anhvangiaotiepbienhoa.pages.dev/flashcards — Ôn từ vựng bằng thẻ lật.
+- Quiz: https://anhvangiaotiepbienhoa.pages.dev/quiz — 5 câu trắc nghiệm phản xạ.
+- Ngữ pháp 12 thì: https://anhvangiaotiepbienhoa.pages.dev/ngu-phap-12-thi — 100 cấu trúc câu, 1.200 câu luyện thì.
+- Kiểm tra trình độ: https://anhvangiaotiepbienhoa.pages.dev/kiem-tra-trinh-do — 50 câu, kết quả ước lượng A1–C2.
+- Góc tiếng Anh: https://anhvangiaotiepbienhoa.pages.dev/goc-tieng-anh — 100 bài viết, mỗi bài một trang riêng.
+- Vui nhộn: https://anhvangiaotiepbienhoa.pages.dev/tieng-anh-vui-nhon — 1.000 mẩu học vui: chuyện, thơ, bài hát.
+- Bài viết: https://anhvangiaotiepbienhoa.pages.dev/bai-viet — Bài học và mẫu câu đăng hằng ngày.
+- FAQ: https://anhvangiaotiepbienhoa.pages.dev/hoi-dap — Giải đáp các câu hỏi thường gặp.
+- Liên hệ: https://anhvangiaotiepbienhoa.pages.dev/lien-he — Hotline, Zalo, địa chỉ và bản đồ.
 
-## Main topics
-- Tiếng Anh giao tiếp căn bản và cho người mất gốc
-- Tiếng Anh giao tiếp cho người đi làm
-- Tiếng Anh công sở và tiếng Anh chuyên ngành
-- Phát âm, từ vựng, nghe và nói
-- Ngữ pháp tiếng Anh ứng dụng
-- Tài liệu và bài tập tự học tiếng Anh
+## Khóa học (mỗi khóa một trang)
+- Anh văn giao tiếp: https://anhvangiaotiepbienhoa.pages.dev/khoa-hoc-anh-van-giao-tiep
+- Anh văn giao tiếp cho người mất gốc: https://anhvangiaotiepbienhoa.pages.dev/khoa-hoc-anh-van-giao-tiep-cho-nguoi-mat-goc
+- Tiếng Anh giao tiếp cho người đi làm: https://anhvangiaotiepbienhoa.pages.dev/khoa-hoc-tieng-anh-giao-tiep-cho-nguoi-di-lam
+- Văn phạm tiếng Anh giao tiếp: https://anhvangiaotiepbienhoa.pages.dev/khoa-hoc-van-pham-tieng-anh-giao-tiep
+- Anh văn thương mại: https://anhvangiaotiepbienhoa.pages.dev/khoa-hoc-anh-van-thuong-mai
+- Anh văn phỏng vấn xin việc: https://anhvangiaotiepbienhoa.pages.dev/khoa-hoc-anh-van-phong-van-xin-viec
+- Anh văn phỏng vấn xin Visa Mỹ: https://anhvangiaotiepbienhoa.pages.dev/khoa-hoc-anh-van-phong-van-xin-visa-my
+- Anh văn du lịch & xuất cảnh: https://anhvangiaotiepbienhoa.pages.dev/khoa-hoc-anh-van-du-lich-xuat-canh
+- Anh văn chuyên ngành Nails: https://anhvangiaotiepbienhoa.pages.dev/khoa-hoc-anh-van-chuyen-nganh-nails
+- Anh văn giao tiếp chuyên ngành Kế toán: https://anhvangiaotiepbienhoa.pages.dev/khoa-hoc-anh-van-giao-tiep-chuyen-nganh-ke-toan
+- Anh văn giao tiếp chuyên ngành Nhân sự: https://anhvangiaotiepbienhoa.pages.dev/khoa-hoc-anh-van-giao-tiep-chuyen-nganh-nhan-su
+- Tiếng Anh giao tiếp chuyên ngành Kỹ thuật: https://anhvangiaotiepbienhoa.pages.dev/khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-ky-thuat
+- Tiếng Anh giao tiếp chuyên ngành Nhà hàng Khách sạn: https://anhvangiaotiepbienhoa.pages.dev/khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-nha-hang-khach-san
+- Tiếng Anh giao tiếp chuyên ngành Tài chính Ngân hàng: https://anhvangiaotiepbienhoa.pages.dev/khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-tai-chinh-ngan-hang
+- Tiếng Anh giao tiếp chuyên ngành AI: https://anhvangiaotiepbienhoa.pages.dev/khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-ai
+- Vietnamese for Foreigners: https://anhvangiaotiepbienhoa.pages.dev/khoa-hoc-vietnamese-for-foreigners
 
-## Contact
+## Chuyên mục thư viện (mỗi chuyên mục một trang)
+- Giao tiếp hằng ngày: https://anhvangiaotiepbienhoa.pages.dev/thu-vien-hoc-giao-tiep-hang-ngay
+- Tiếng Anh công sở: https://anhvangiaotiepbienhoa.pages.dev/thu-vien-hoc-tieng-anh-cong-so
+- QA/QC & nhà máy: https://anhvangiaotiepbienhoa.pages.dev/thu-vien-hoc-qa-qc-nha-may
+- Phỏng vấn xin việc: https://anhvangiaotiepbienhoa.pages.dev/thu-vien-hoc-phong-van-xin-viec
+- Tiếng Anh du lịch: https://anhvangiaotiepbienhoa.pages.dev/thu-vien-hoc-tieng-anh-du-lich
+- Tiếng Anh nhà hàng: https://anhvangiaotiepbienhoa.pages.dev/thu-vien-hoc-tieng-anh-nha-hang
+- Tiếng Anh ngành Nail: https://anhvangiaotiepbienhoa.pages.dev/thu-vien-hoc-tieng-anh-nganh-nail
+- Tiếng Anh bán hàng: https://anhvangiaotiepbienhoa.pages.dev/thu-vien-hoc-tieng-anh-ban-hang
+- Business English: https://anhvangiaotiepbienhoa.pages.dev/thu-vien-hoc-business-english
+- Phát âm & phản xạ: https://anhvangiaotiepbienhoa.pages.dev/thu-vien-hoc-phat-am-phan-xa
+
+## Bài viết Góc tiếng Anh
+Danh sách đầy đủ 100 bài: https://anhvangiaotiepbienhoa.pages.dev/goc-tieng-anh
+
+## Liên hệ
 - Điện thoại / Zalo: 0903 774 745
 - Email: thandongtre@gmail.com
-- Địa chỉ hiển thị trên website: 19/6 Đường Thầy Trần, KP6, phường Long Bình, Đồng Nai
+- Địa chỉ: 19/6 Đường Thầy Trần, KP6, phường Long Bình, Đồng Nai
 
-## Important
+## Lưu ý
 Thông tin khóa học, lịch học và học phí cần được xác nhận trực tiếp với trung tâm. Tài liệu này chỉ hỗ trợ hệ thống đọc hiểu cấu trúc website; không thay thế nội dung từng trang.
