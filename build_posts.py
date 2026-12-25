@@ -10,6 +10,7 @@ Hashtag: #a #b    (tùy chọn)
 Nội dung bài..."""
 import re,html,json,unicodedata,glob,os
 U='https://anhvangiaotiepbienhoa.pages.dev/'
+SUFFIX='-tieng-anh-giao-tiep-bien-hoa'   # phải giống slugify.SUFFIX trong slug.js
 def slug(t):
     t=unicodedata.normalize('NFD',t.replace('đ','d').replace('Đ','D')); t=''.join(c for c in t if unicodedata.category(c)!='Mn')
     return re.sub(r'[^a-z0-9]+','-',t.lower()).strip('-')[:60]
@@ -27,7 +28,7 @@ for blk in re.split(r'^===',open('bai-viet.txt',encoding='utf-8').read().replace
     meta={}; i=0
     while i<len(rest) and re.match(r'^(Mô tả|Từ khóa|Hashtag|Ảnh):',rest[i]): k,_,v=rest[i].partition(':'); meta[k]=v.strip(); i+=1
     body='\n'.join(rest[i:]).strip(); desc=meta.get('Mô tả') or re.sub(r'\s+',' ',body)[:155]
-    posts.append(dict(date=date,title=title,body=body,desc=desc,kw=meta.get('Từ khóa',''),tags=meta.get('Hashtag',''),img=meta.get('Ảnh',''),file=f'bv-{date}-{slug(title)}'))
+    posts.append(dict(date=date,title=title,body=body,desc=desc,kw=meta.get('Từ khóa',''),tags=meta.get('Hashtag',''),img=meta.get('Ảnh',''),file=f'bv-{date}-{slug(title)}{SUFFIX}'))
 posts.sort(key=lambda p:p['date'],reverse=True)
 for f in glob.glob('bv-*.html'): os.remove(f)
 for p in posts:
@@ -35,11 +36,11 @@ for p in posts:
     ld={"@context":"https://schema.org","@type":"Article","headline":p['title'],"description":p['desc'],"datePublished":p['date'],"inLanguage":"vi-VN","mainEntityOfPage":url,"author":{"@type":"Person","name":"Thầy Trần"},"publisher":{"@type":"Organization","name":"Tiếng Anh Giao Tiếp Biên Hòa"}}
     if p['img']: ld["image"]=U+p['img']
     img=f'<img src="{E_(p["img"])}" alt="{E_(p["title"])}">' if p['img'] else ''
-    b=f'<article class="card"><time datetime="{p["date"]}">{d}</time><h1>{E_(p["title"])}</h1>{img}'+''.join(f'<p>{E_(x)}</p>' for x in p['body'].split('\n\n'))+(f'<div class="tags">{E_(p["tags"])}</div>' if p['tags'] else '')+'</article><a href="/bai-viet">← Tất cả bài viết</a>'
+    b=f'<article class="card"><time datetime="{p["date"]}">{d}</time><h1>{E_(p["title"])}</h1>{img}'+''.join(f'<p>{E_(x)}</p>' for x in p['body'].split('\n\n'))+(f'<div class="tags">{E_(p["tags"])}</div>' if p['tags'] else '')+'</article><a href="/bai-viet-tieng-anh-giao-tiep-bien-hoa">← Tất cả bài viết</a>'
     extra=(f'<meta name="keywords" content="{E_(p["kw"])}">' if p['kw'] else '')+f'<script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script>'
     open(p['file']+'.html','w',encoding='utf-8').write(page(p['title'],p['desc'],url,b,extra))
 items=''.join(f'<article class="card"><time datetime="{p["date"]}">{"/".join(reversed(p["date"].split("-")))}</time><h2><a href="/{p["file"]}">{E_(p["title"])}</a></h2><p>{E_(p["desc"])}</p></article>' for p in posts)
 LIST_KW='bài viết tiếng anh giao tiếp, mẫu câu tiếng anh mỗi ngày, học tiếng anh hằng ngày, tiếng anh giao tiếp biên hòa'
 LIST_TAGS='#BaiVietTiengAnh #MauCauMoiNgay #TiengAnhGiaoTiep #BienHoa'
-open('bai-viet.html','w',encoding='utf-8').write(page('Bài viết tiếng Anh giao tiếp hằng ngày | Tiếng Anh Giao Tiếp Biên Hòa','Mẫu câu và bài học tiếng Anh giao tiếp mỗi ngày từ trung tâm anh văn giao tiếp Biên Hòa.',U+'bai-viet','<h1>Bài viết hằng ngày</h1><div class="tags">'+LIST_TAGS+'</div>'+items,'<meta name="keywords" content="'+LIST_KW+'">',og='website'))
+open(f'bai-viet{SUFFIX}.html','w',encoding='utf-8').write(page('Bài viết tiếng Anh giao tiếp hằng ngày | Tiếng Anh Giao Tiếp Biên Hòa','Mẫu câu và bài học tiếng Anh giao tiếp mỗi ngày từ trung tâm anh văn giao tiếp Biên Hòa.',U+'bai-viet'+SUFFIX,'<h1>Bài viết hằng ngày</h1><div class="tags">'+LIST_TAGS+'</div>'+items,'<meta name="keywords" content="'+LIST_KW+'">',og='website'))
 print(len(posts),'bài,',[p['file'] for p in posts])

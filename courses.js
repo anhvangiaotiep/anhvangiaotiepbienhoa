@@ -7,7 +7,7 @@ courseInfo.forEach((c,i)=>{
  d.innerHTML=`<div class="num">CHƯƠNG TRÌNH ${String(i+1).padStart(2,'0')} <span>${c[3]}</span></div>
  <h3>${c[0]}</h3><span class="pill">${c[1]}</span><p>${c[2]}</p>
  <button type="button" aria-expanded="false">Khám phá nội dung khóa học <span aria-hidden="true">＋</span></button>
- <a class="course-link" href="/khoa-hoc-${slugify(c[0])}">Xem trang riêng của khóa học →</a>
+ <a class="course-link" href="/khoa-hoc-${slugify(c[0])}${slugify.SUFFIX}">Xem trang riêng của khóa học →</a>
 <div class="course-detail">
  <div class="course-detail-block"><b>Phù hợp với</b><p>${c[5]}</p></div>
  <div class="course-detail-block"><b>Nội dung học</b><p>${c[6]}</p></div>

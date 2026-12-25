@@ -13,6 +13,7 @@
 const fs = require('fs'), path = require('path'), vm = require('vm'), crypto = require('crypto');
 const slugify = require('./slug.js');
 const cfg = require('./site.config.js');
+const SUF = slugify.SUFFIX;
 
 const ROOT = __dirname, O = cfg.origin;
 const R = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
@@ -65,7 +66,7 @@ FOOTER = fixLinks(FOOTER);
 const header = active => '<header class="header"><div class="wrap nav"><a class="brand" href="/"><span class="logo">BINEC</span><span class="brand-name">TIẾNG ANH GIAO TIẾP<small>BIÊN HÒA · PRACTICAL ENGLISH</small></span></a>' +
   '<button aria-label="Mở menu" class="mobile-toggle" id="menuToggle">☰</button><nav class="navlinks" id="navLinks" aria-label="Menu chính">' +
   cfg.pages.map(p => `<a href="${p.path}"${p.path === active ? ' class="active" aria-current="page"' : ''}>${p.nav}</a>`).join('') +
-  '</nav><a class="nav-cta" href="/lien-he">Liên hệ tư vấn ↗</a></div></header>';
+  '</nav><a class="nav-cta" href="/lien-he-tieng-anh-giao-tiep-bien-hoa">Liên hệ tư vấn ↗</a></div></header>';
 
 const section = id => fixLinks(R(`phan-${id}.html`));
 
@@ -128,13 +129,13 @@ function dynamicBlock(name) {
   }
   if (name === '@topic-links') {
     return '<section class="topic-links"><div class="wrap"><div class="section-head"><div><div class="tagline">10 chuyên mục</div><h2>Mỗi chuyên mục có một trang riêng</h2><p>Xem trọn 50 mục của từng chuyên mục trên một trang để đọc, in hoặc chia sẻ.</p></div></div><div class="explore-grid">' +
-      Object.values(topics).map(t => `<a class="explore-card" href="/thu-vien-hoc-${slugify(t.title)}"><b>${esc(t.title)}</b><span>${t.items.length} mục · ${esc(clip(t.description, 90))}</span></a>`).join('') +
+      Object.values(topics).map(t => `<a class="explore-card" href="/thu-vien-hoc-${slugify(t.title)}${SUF}"><b>${esc(t.title)}</b><span>${t.items.length} mục · ${esc(clip(t.description, 90))}</span></a>`).join('') +
       '</div></div></section>';
   }
   if (name === '@article-links') {
     const cats = [...new Set(articles.map(a => a.category))];
     return '<section class="article-links"><div class="wrap"><div class="section-head"><div><div class="tagline">Tất cả bài viết</div><h2>Danh sách 100 bài theo chuyên mục</h2></div></div>' +
-      cats.map(c => `<h3>${esc(c)}</h3><ul>` + articles.filter(a => a.category === c).map(a => `<li><a href="/goc-tieng-anh-${slugify(a.title)}">${esc(a.title)}</a></li>`).join('') + '</ul>').join('') +
+      cats.map(c => `<h3>${esc(c)}</h3><ul>` + articles.filter(a => a.category === c).map(a => `<li><a href="/goc-tieng-anh-${slugify(a.title)}${SUF}">${esc(a.title)}</a></li>`).join('') + '</ul>').join('') +
       '</div></section>';
   }
   throw new Error('Khối động không biết: ' + name);
@@ -163,7 +164,7 @@ for (const p of cfg.pages) {
 const splitList = s => String(s).split(/;\s*/).map(x => x.trim()).filter(Boolean);
 const listHtml = s => '<ul class="detail-list">' + splitList(s).map(x => `<li>${esc(x.replace(/\.$/, ''))}</li>`).join('') + '</ul>';
 courses.forEach((c, i) => {
-  const slug = slugify(c[0]), pth = '/khoa-hoc-' + slug, name = c[0];
+  const slug = slugify(c[0]) + SUF, pth = '/khoa-hoc-' + slug, name = c[0];
   const p = {
     path: pth, nav: name, schemaType: 'WebPage',
     title: clip(`${name} tại Biên Hòa | BINEC`, 66),
@@ -171,7 +172,7 @@ courses.forEach((c, i) => {
     keywords: [name.toLowerCase(), `${name.toLowerCase()} biên hòa`, 'tiếng anh giao tiếp biên hòa', 'BINEC', c[1].toLowerCase()],
     hashtags: ['#' + pascal(name), '#KhoaHocTiengAnh', '#TiengAnhBienHoa', '#BINEC'],
     h1: `${name} tại Biên Hòa`, intro: c[2],
-    crumbs: [{ name: 'Trang chủ', path: '/' }, { name: 'Khóa học', path: '/khoa-hoc' }, { name, path: pth }],
+    crumbs: [{ name: 'Trang chủ', path: '/' }, { name: 'Khóa học', path: '/khoa-hoc-tieng-anh-giao-tiep-bien-hoa' }, { name, path: pth }],
     ogType: 'article',
   };
   p.extraGraph = [{
@@ -191,17 +192,17 @@ courses.forEach((c, i) => {
 <h2>Kết quả hướng tới</h2><p>${esc(c[8])}</p>
 <p class="course-note">Lịch học, hình thức (1 kèm 1, nhóm, trực tiếp hoặc online) và học phí được tư vấn theo mục tiêu của từng học viên. Vui lòng liên hệ để xác nhận.</p>
 </article>
-<aside class="course-side"><div class="side-card"><h3>Đăng ký học thử miễn phí</h3><p>Kiểm tra trình độ và trao đổi lộ trình với Thầy Trần.</p><a class="btn gold" href="tel:${cfg.phoneRaw}">☎ ${cfg.phone}</a><a class="btn" href="https://zalo.me/${cfg.phoneRaw}" rel="noopener" target="_blank">Nhắn Zalo tư vấn</a><a class="side-link" href="/kiem-tra-trinh-do">Làm bài kiểm tra trình độ →</a></div></aside>
+<aside class="course-side"><div class="side-card"><h3>Đăng ký học thử miễn phí</h3><p>Kiểm tra trình độ và trao đổi lộ trình với Thầy Trần.</p><a class="btn gold" href="tel:${cfg.phoneRaw}">☎ ${cfg.phone}</a><a class="btn" href="https://zalo.me/${cfg.phoneRaw}" rel="noopener" target="_blank">Nhắn Zalo tư vấn</a><a class="side-link" href="/kiem-tra-trinh-do-tieng-anh-giao-tiep-bien-hoa">Làm bài kiểm tra trình độ →</a></div></aside>
 </div></section>
-<section class="related"><div class="wrap"><h2>Khóa học khác</h2><div class="explore-grid">${rel.map(o => `<a class="explore-card" href="/khoa-hoc-${slugify(o.x[0])}"><span class="ex-ico" aria-hidden="true">${o.x[3]}</span><b>${esc(o.x[0])}</b><span>${esc(clip(o.x[2], 100))}</span></a>`).join('')}</div><p><a class="back-link" href="/khoa-hoc">← Xem cả 16 chương trình</a></p></div></section>
+<section class="related"><div class="wrap"><h2>Khóa học khác</h2><div class="explore-grid">${rel.map(o => `<a class="explore-card" href="/khoa-hoc-${slugify(o.x[0])}${SUF}"><span class="ex-ico" aria-hidden="true">${o.x[3]}</span><b>${esc(o.x[0])}</b><span>${esc(clip(o.x[2], 100))}</span></a>`).join('')}</div><p><a class="back-link" href="/khoa-hoc-tieng-anh-giao-tiep-bien-hoa">← Xem cả 16 chương trình</a></p></div></section>
 ${cta()}`;
-  add(`khoa-hoc-${slug}.html`, shell(p, main, [], '/khoa-hoc'), pth);
+  add(`khoa-hoc-${slug}.html`, shell(p, main, [], '/khoa-hoc-tieng-anh-giao-tiep-bien-hoa'), pth);
   sitemap.push({ loc: pth, lastmod: today });
 });
 
 // ---------- 3. trang chuyên mục thư viện ----------
 Object.values(topics).forEach(t => {
-  const slug = slugify(t.title), pth = '/thu-vien-hoc-' + slug, n = t.items.length;
+  const slug = slugify(t.title) + SUF, pth = '/thu-vien-hoc-' + slug, n = t.items.length;
   const p = {
     path: pth, nav: t.title,
     title: clip(`${t.title}: ${n} Mẫu Câu & Từ Vựng Tiếng Anh | BINEC`, 66),
@@ -209,15 +210,15 @@ Object.values(topics).forEach(t => {
     keywords: [t.title.toLowerCase(), `${t.title.toLowerCase()} tiếng anh`, 'mẫu câu tiếng anh', 'từ vựng tiếng anh', 'tiếng anh giao tiếp biên hòa'],
     hashtags: ['#' + pascal(t.title), '#MauCauTiengAnh', '#TuVungTiengAnh', '#BienHoa'],
     h1: `${t.title}: ${n} mẫu câu và từ vựng tiếng Anh`, intro: t.description,
-    crumbs: [{ name: 'Trang chủ', path: '/' }, { name: 'Thư viện học', path: '/thu-vien-hoc' }, { name: t.title, path: pth }],
+    crumbs: [{ name: 'Trang chủ', path: '/' }, { name: 'Thư viện học', path: '/thu-vien-hoc-tieng-anh-giao-tiep-bien-hoa' }, { name: t.title, path: pth }],
     schemaType: 'CollectionPage',
   };
   const cards = t.items.map(it => `<article class="phrase"><span class="phrase-no">${it.type === 'phrase' ? 'PHRASE' : 'VOCABULARY'} · ${it.id}</span><h3>${esc(it.en)}</h3><div class="translation">${esc(it.vi)}</div><div class="example"><b>Example:</b> ${esc(it.example)}<br><span>${esc(it.exampleVi)}</span></div><div class="context">Ứng dụng: ${esc(it.context)}</div></article>`).join('');
   const others = Object.values(topics).filter(x => x !== t);
   const main = pageHero(p, p.crumbs) + `<section class="library topic-page"><div class="wrap"><div class="phrase-grid">${cards}</div>
-<p class="topic-actions"><a class="btn" href="/flashcards">Ôn bằng flashcards →</a> <a class="btn light" href="/thu-vien-hoc">Tìm trong cả 500 mục</a></p></div></section>
-<section class="related"><div class="wrap"><h2>Chuyên mục khác</h2><div class="explore-grid">${others.map(x => `<a class="explore-card" href="/thu-vien-hoc-${slugify(x.title)}"><b>${esc(x.title)}</b><span>${x.items.length} mục</span></a>`).join('')}</div></div></section>${cta()}`;
-  add(`thu-vien-hoc-${slug}.html`, shell(p, main, [], '/thu-vien-hoc'), pth);
+<p class="topic-actions"><a class="btn" href="/flashcards-tieng-anh-giao-tiep-bien-hoa">Ôn bằng flashcards →</a> <a class="btn light" href="/thu-vien-hoc-tieng-anh-giao-tiep-bien-hoa">Tìm trong cả 500 mục</a></p></div></section>
+<section class="related"><div class="wrap"><h2>Chuyên mục khác</h2><div class="explore-grid">${others.map(x => `<a class="explore-card" href="/thu-vien-hoc-${slugify(x.title)}${SUF}"><b>${esc(x.title)}</b><span>${x.items.length} mục</span></a>`).join('')}</div></div></section>${cta()}`;
+  add(`thu-vien-hoc-${slug}.html`, shell(p, main, [], '/thu-vien-hoc-tieng-anh-giao-tiep-bien-hoa'), pth);
   sitemap.push({ loc: pth, lastmod: today });
 });
 
@@ -228,13 +229,13 @@ const paragraphs = txt => {
   return out2;
 };
 articles.forEach((a, i) => {
-  const slug = slugify(a.title), pth = '/goc-tieng-anh-' + slug;
+  const slug = slugify(a.title) + SUF, pth = '/goc-tieng-anh-' + slug;
   const p = {
     path: pth, nav: a.title, ogType: 'article',
     title: clip(`${a.title} | Góc Tiếng Anh BINEC`, 66), description: clip(a.description, 158),
     keywords: String(a.keywords).split(/,\s*/).filter(Boolean), hashtags: String(a.hashtags).split(/\s+/).filter(Boolean),
     h1: a.title, intro: a.description,
-    crumbs: [{ name: 'Trang chủ', path: '/' }, { name: 'Góc tiếng Anh', path: '/goc-tieng-anh' }, { name: a.title, path: pth }],
+    crumbs: [{ name: 'Trang chủ', path: '/' }, { name: 'Góc tiếng Anh', path: '/goc-tieng-anh-tieng-anh-giao-tiep-bien-hoa' }, { name: a.title, path: pth }],
   };
   p.extraGraph = [{
     '@type': 'Article', '@id': O + pth + '#article', headline: a.title, description: a.description, keywords: p.keywords.join(', '),
@@ -245,15 +246,15 @@ articles.forEach((a, i) => {
   const same = articles.filter(x => x.category === a.category && x !== a).slice(0, 4);
   const main = pageHero(p, p.crumbs) + `
 <section class="article-page"><div class="wrap article-wrap"><article class="prose">
-<p class="article-cat"><a href="/goc-tieng-anh">Góc tiếng Anh</a> · ${esc(a.category)}</p>
+<p class="article-cat"><a href="/goc-tieng-anh-tieng-anh-giao-tiep-bien-hoa">Góc tiếng Anh</a> · ${esc(a.category)}</p>
 ${paragraphs(a.content).map(x => `<p>${esc(x)}</p>`).join('\n')}
 <div class="article-tags"><b>Từ khóa:</b> ${p.keywords.map(esc).join(', ')}</div>
-<nav class="article-nav" aria-label="Bài trước và bài sau">${prev ? `<a href="/goc-tieng-anh-${slugify(prev.title)}">← ${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a href="/goc-tieng-anh-${slugify(next.title)}">${esc(next.title)} →</a>` : '<span></span>'}</nav>
+<nav class="article-nav" aria-label="Bài trước và bài sau">${prev ? `<a href="/goc-tieng-anh-${slugify(prev.title)}${SUF}">← ${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a href="/goc-tieng-anh-${slugify(next.title)}${SUF}">${esc(next.title)} →</a>` : '<span></span>'}</nav>
 </article>
-<aside class="course-side"><div class="side-card"><h3>Muốn luyện cùng giáo viên?</h3><p>Học thử miễn phí và nhận lộ trình theo mục tiêu của bạn tại Biên Hòa.</p><a class="btn gold" href="tel:${cfg.phoneRaw}">☎ ${cfg.phone}</a><a class="btn" href="/khoa-hoc">Xem khóa học</a><a class="side-link" href="/kiem-tra-trinh-do">Kiểm tra trình độ →</a></div>
-<div class="side-card"><h3>Cùng chuyên mục</h3><ul class="side-list">${same.map(x => `<li><a href="/goc-tieng-anh-${slugify(x.title)}">${esc(x.title)}</a></li>`).join('')}</ul></div></aside>
+<aside class="course-side"><div class="side-card"><h3>Muốn luyện cùng giáo viên?</h3><p>Học thử miễn phí và nhận lộ trình theo mục tiêu của bạn tại Biên Hòa.</p><a class="btn gold" href="tel:${cfg.phoneRaw}">☎ ${cfg.phone}</a><a class="btn" href="/khoa-hoc-tieng-anh-giao-tiep-bien-hoa">Xem khóa học</a><a class="side-link" href="/kiem-tra-trinh-do-tieng-anh-giao-tiep-bien-hoa">Kiểm tra trình độ →</a></div>
+<div class="side-card"><h3>Cùng chuyên mục</h3><ul class="side-list">${same.map(x => `<li><a href="/goc-tieng-anh-${slugify(x.title)}${SUF}">${esc(x.title)}</a></li>`).join('')}</ul></div></aside>
 </div></section>${cta()}`;
-  add(`goc-tieng-anh-${slug}.html`, shell(p, main, [], '/goc-tieng-anh'), pth);
+  add(`goc-tieng-anh-${slug}.html`, shell(p, main, [], '/goc-tieng-anh-tieng-anh-giao-tiep-bien-hoa'), pth);
   sitemap.push({ loc: pth, lastmod: today });
 });
 
@@ -281,11 +282,14 @@ fs.writeFileSync(path.join(ROOT, 'sitemap.xml'),
   '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   urls.map(u => `  <url><loc>${O}${u.loc === '/' ? '/' : u.loc}</loc><lastmod>${u.lastmod}</lastmod></url>`).join('\n') + '\n</urlset>\n');
 
-// ---------- 6b. _redirects: đường dẫn dạng thư mục (/khoa-hoc/x) → đường dẫn phẳng (/khoa-hoc-x) ----------
+// ---------- 6b. _redirects: đường dẫn cũ (chưa có hậu tố, kể cả dạng thư mục /khoa-hoc/x) → đường dẫn mới, 301 ----------
 const redirects = [];
-for (const m of manifest) {
-  const mm = m.path.match(/^\/(khoa-hoc|thu-vien-hoc|goc-tieng-anh)-(.+)$/);
-  if (mm && !pageByPath[m.path]) redirects.push(`/${mm[1]}/${mm[2]} ${m.path} 301`);
+for (const u of [...manifest.map(m => m.path), ...cfg.pages.filter(p => p.external).map(p => p.path), ...posts.map(p => p.loc)]) {
+  if (!u.endsWith(SUF)) continue;                       // trang chủ
+  const old = u.slice(0, -SUF.length);
+  redirects.push(`${old} ${u} 301`);
+  const mm = old.match(/^\/(khoa-hoc|thu-vien-hoc|goc-tieng-anh)-(.+)$/);
+  if (mm && !pageByPath[u]) redirects.push(`/${mm[1]}/${mm[2]} ${u} 301`);
 }
 fs.writeFileSync(path.join(ROOT, '_redirects'), '# Tự sinh bởi build.js — không sửa tay\n' + redirects.join('\n') + '\n');
 
@@ -299,13 +303,13 @@ fs.writeFileSync(path.join(ROOT, 'llms.txt'), `# Anh Văn Giao Tiếp Biên Hòa
 ${cfg.pages.map(line).join('\n')}
 
 ## Khóa học (mỗi khóa một trang)
-${courses.map(c => `- ${c[0]}: ${O}/khoa-hoc-${slugify(c[0])}`).join('\n')}
+${courses.map(c => `- ${c[0]}: ${O}/khoa-hoc-${slugify(c[0])}${SUF}`).join('\n')}
 
 ## Chuyên mục thư viện (mỗi chuyên mục một trang)
-${Object.values(topics).map(t => `- ${t.title}: ${O}/thu-vien-hoc-${slugify(t.title)}`).join('\n')}
+${Object.values(topics).map(t => `- ${t.title}: ${O}/thu-vien-hoc-${slugify(t.title)}${SUF}`).join('\n')}
 
 ## Bài viết Góc tiếng Anh
-Danh sách đầy đủ 100 bài: ${O}/goc-tieng-anh
+Danh sách đầy đủ 100 bài: ${O}/goc-tieng-anh${SUF}
 
 ## Liên hệ
 - Điện thoại / Zalo: ${cfg.phone}

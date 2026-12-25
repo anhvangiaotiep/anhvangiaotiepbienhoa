@@ -10,7 +10,7 @@ function renderArticles(){
  let arr=articleData.filter(a=>(!cat||a.category===cat)&&(!q||[a.title,a.description,a.hashtags,a.keywords,a.content].join(' ').toLowerCase().includes(q)));
  let start=articlePage*12,view=arr.slice(start,start+12);
  $('articleCount').textContent=`Hiển thị ${view.length} / ${arr.length} bài viết phù hợp · Tổng thư viện ${articleData.length} bài`;
- $('articleGrid').innerHTML=view.map((a,i)=>`<article class="article-card"><div class="meta">${safeText(a.category)} · BÀI ${start+i+1}</div><h3><a href="/goc-tieng-anh-${slugify(a.title)}">${safeText(a.title)}</a></h3><p>${safeText(a.description)}</p><div class="hashtags">${safeText(a.hashtags)}</div><p style="font-size:11px;color:#6b8299"><b>Keywords:</b> ${safeText(a.keywords)}</p><details><summary>Đọc nội dung bài viết</summary><div class="body-copy">${safeText(a.content)}</div></details></article>`).join('')||'<div class="empty">Không tìm thấy bài viết phù hợp.</div>';
+ $('articleGrid').innerHTML=view.map((a,i)=>`<article class="article-card"><div class="meta">${safeText(a.category)} · BÀI ${start+i+1}</div><h3><a href="/goc-tieng-anh-${slugify(a.title)}${slugify.SUFFIX}">${safeText(a.title)}</a></h3><p>${safeText(a.description)}</p><div class="hashtags">${safeText(a.hashtags)}</div><p style="font-size:11px;color:#6b8299"><b>Keywords:</b> ${safeText(a.keywords)}</p><details><summary>Đọc nội dung bài viết</summary><div class="body-copy">${safeText(a.content)}</div></details></article>`).join('')||'<div class="empty">Không tìm thấy bài viết phù hợp.</div>';
  $('articlePrev').disabled=articlePage===0;$('articleNext').disabled=start+12>=arr.length;
 }
 $('articleSearch').addEventListener('input',()=>{articlePage=0;renderArticles()});

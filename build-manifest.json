@@ -1,986 +1,986 @@
 {
  "files": [
   "index.html",
-  "khoa-hoc.html",
-  "thay-tran.html",
-  "danh-gia.html",
-  "thu-vien-hoc.html",
-  "bach-khoa-tieng-anh.html",
-  "flashcards.html",
-  "quiz.html",
-  "ngu-phap-12-thi.html",
-  "kiem-tra-trinh-do.html",
-  "goc-tieng-anh.html",
-  "tieng-anh-vui-nhon.html",
-  "hoi-dap.html",
-  "lien-he.html",
-  "khoa-hoc-anh-van-giao-tiep.html",
-  "khoa-hoc-anh-van-giao-tiep-cho-nguoi-mat-goc.html",
-  "khoa-hoc-tieng-anh-giao-tiep-cho-nguoi-di-lam.html",
-  "khoa-hoc-van-pham-tieng-anh-giao-tiep.html",
-  "khoa-hoc-anh-van-thuong-mai.html",
-  "khoa-hoc-anh-van-phong-van-xin-viec.html",
-  "khoa-hoc-anh-van-phong-van-xin-visa-my.html",
-  "khoa-hoc-anh-van-du-lich-xuat-canh.html",
-  "khoa-hoc-anh-van-chuyen-nganh-nails.html",
-  "khoa-hoc-anh-van-giao-tiep-chuyen-nganh-ke-toan.html",
-  "khoa-hoc-anh-van-giao-tiep-chuyen-nganh-nhan-su.html",
-  "khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-ky-thuat.html",
-  "khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-nha-hang-khach-san.html",
-  "khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-tai-chinh-ngan-hang.html",
-  "khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-ai.html",
-  "khoa-hoc-vietnamese-for-foreigners.html",
-  "thu-vien-hoc-giao-tiep-hang-ngay.html",
-  "thu-vien-hoc-tieng-anh-cong-so.html",
-  "thu-vien-hoc-qa-qc-nha-may.html",
-  "thu-vien-hoc-phong-van-xin-viec.html",
-  "thu-vien-hoc-tieng-anh-du-lich.html",
-  "thu-vien-hoc-tieng-anh-nha-hang.html",
-  "thu-vien-hoc-tieng-anh-nganh-nail.html",
-  "thu-vien-hoc-tieng-anh-ban-hang.html",
-  "thu-vien-hoc-business-english.html",
-  "thu-vien-hoc-phat-am-phan-xa.html",
-  "goc-tieng-anh-luyen-am-cuoi-s-va-z.html",
-  "goc-tieng-anh-ghi-nho-10-tu-moi-moi-ngay.html",
-  "goc-tieng-anh-phan-biet-hien-tai-don-va-hien-tai-tiep-dien.html",
-  "goc-tieng-anh-mo-dau-cuoc-tro-chuyen-bang-tieng-anh.html",
-  "goc-tieng-anh-nghe-lay-y-chinh-truoc-khi-nghe-chi-tiet.html",
-  "goc-tieng-anh-skimming-doc-nhanh-tim-y-chinh.html",
-  "goc-tieng-anh-bo-cuc-email-tieng-anh-chuyen-nghiep.html",
-  "goc-tieng-anh-phan-bo-thoi-gian-khi-lam-bai-thi.html",
-  "goc-tieng-anh-xac-dinh-muc-tieu-truoc-khi-chon-trung-tam.html",
-  "goc-tieng-anh-tim-nhanh-mau-cau-trong-thu-vien-website.html",
-  "goc-tieng-anh-phan-biet-va-i.html",
-  "goc-tieng-anh-hoc-collocations-theo-chu-de-cong-viec.html",
-  "goc-tieng-anh-cach-dung-hien-tai-hoan-thanh.html",
-  "goc-tieng-anh-cach-yeu-cau-nhac-lai-lich-su.html",
-  "goc-tieng-anh-luyen-nghe-voi-transcript.html",
-  "goc-tieng-anh-scanning-tim-thong-tin-cu-the.html",
-  "goc-tieng-anh-viet-loi-yeu-cau-lich-su.html",
-  "goc-tieng-anh-chien-luoc-xu-ly-cau-hoi-trac-nghiem.html",
-  "goc-tieng-anh-nhung-cau-hoi-nen-hoi-khi-tu-van-khoa-hoc.html",
-  "goc-tieng-anh-cach-dung-flashcards-moi-ngay.html",
-  "goc-tieng-anh-phat-am-duoi-ed-dung-cach.html",
-  "goc-tieng-anh-phan-biet-make-va-do.html",
-  "goc-tieng-anh-khi-nao-dung-qua-khu-don.html",
-  "goc-tieng-anh-dien-dat-y-kien-va-dong-tinh.html",
-  "goc-tieng-anh-nghe-noi-am-trong-hoi-thoai.html",
-  "goc-tieng-anh-doan-nghia-tu-moi-qua-ngu-canh.html",
-  "goc-tieng-anh-cach-viet-email-follow-up.html",
-  "goc-tieng-anh-chuan-bi-ielts-tu-nen-tang.html",
-  "goc-tieng-anh-lop-hoc-giao-tiep-can-co-hoat-dong-gi.html",
-  "goc-tieng-anh-luyen-quiz-va-xem-lai-cau-sai.html",
-  "goc-tieng-anh-dat-trong-am-tu-hai-am-tiet.html",
-  "goc-tieng-anh-dung-flashcards-co-he-thong.html",
-  "goc-tieng-anh-12-thi-tieng-anh-qua-dong-thoi-gian.html",
-  "goc-tieng-anh-cach-tu-choi-loi-moi-kheo-leo.html",
-  "goc-tieng-anh-phan-biet-cac-con-so-khi-nghe.html",
-  "goc-tieng-anh-doc-email-tieng-anh-hieu-qua.html",
-  "goc-tieng-anh-dung-linking-words-trong-doan-van.html",
-  "goc-tieng-anh-toeic-listening-reading-do-gi.html",
-  "goc-tieng-anh-vai-tro-cua-phan-hoi-tu-giao-vien.html",
-  "goc-tieng-anh-theo-doi-tien-do-hoc-tren-website.html",
-  "goc-tieng-anh-noi-am-trong-cau-noi-tu-nhien.html",
-  "goc-tieng-anh-hoc-tu-vung-qua-cau-vi-du.html",
-  "goc-tieng-anh-cau-truc-cau-dieu-kien-co-ban.html",
-  "goc-tieng-anh-hoi-duong-va-chi-duong.html",
-  "goc-tieng-anh-luyen-nghe-tieng-anh-cong-so.html",
-  "goc-tieng-anh-nhan-dien-cau-chu-de-trong-doan-van.html",
-  "goc-tieng-anh-viet-doan-van-theo-cau-truc-peel.html",
-  "goc-tieng-anh-toefl-ibt-va-muc-tieu-hoc-thuat.html",
-  "goc-tieng-anh-hoc-nhom-hay-hoc-mot-kem-mot.html",
-  "goc-tieng-anh-tim-bai-viet-theo-tu-khoa.html",
-  "goc-tieng-anh-ngu-dieu-cau-hoi-yes-no.html",
-  "goc-tieng-anh-on-tu-theo-phuong-phap-lap-ngat-quang.html",
-  "goc-tieng-anh-so-sanh-hon-va-so-sanh-nhat.html",
-  "goc-tieng-anh-goi-mon-tai-nha-hang.html",
-  "goc-tieng-anh-nghe-nhieu-giong-tieng-anh-khac-nhau.html",
-  "goc-tieng-anh-doc-tin-tuc-tieng-anh-cho-nguoi-moi.html",
-  "goc-tieng-anh-tranh-loi-chia-thi-khi-viet.html",
-  "goc-tieng-anh-hieu-dung-khung-cefr-a1-c2.html",
-  "goc-tieng-anh-danh-gia-tien-bo-sau-moi-thang.html",
-  "goc-tieng-anh-ket-hop-thu-vien-va-luyen-noi.html",
-  "goc-tieng-anh-luyen-am-va.html",
-  "goc-tieng-anh-tu-vung-nha-may-va-qa-qc.html",
-  "goc-tieng-anh-menh-de-quan-he-who-which-that.html",
-  "goc-tieng-anh-giao-tiep-khi-goi-dien-thoai.html",
-  "goc-tieng-anh-chep-chinh-ta-ngan-de-tang-do-chinh-xac.html",
-  "goc-tieng-anh-tang-toc-do-doc-ma-van-hieu.html",
-  "goc-tieng-anh-viet-bao-cao-tien-do-ngan.html",
-  "goc-tieng-anh-phan-tich-loi-sau-moi-de-thi-thu.html",
-  "goc-tieng-anh-chon-lich-hoc-phu-hop-nguoi-di-lam.html",
-  "goc-tieng-anh-hoc-tren-dien-thoai-hieu-qua.html",
-  "goc-tieng-anh-phan-biet-va-t.html",
-  "goc-tieng-anh-tu-vung-khi-di-du-lich.html",
-  "goc-tieng-anh-gerund-va-infinitive.html",
-  "goc-tieng-anh-small-talk-noi-cong-so.html",
-  "goc-tieng-anh-cach-chon-toc-do-audio-phu-hop.html",
-  "goc-tieng-anh-ghi-chu-khi-doc-tai-lieu-dai.html",
-  "goc-tieng-anh-mo-ta-bieu-do-bang-tieng-anh.html",
-  "goc-tieng-anh-xay-dung-lich-on-thi-8-tuan.html",
-  "goc-tieng-anh-lop-hoc-theo-tinh-huong-thuc-te.html",
-  "goc-tieng-anh-tao-thoi-quen-hoc-15-phut-moi-ngay.html",
-  "goc-tieng-anh-nhip-dieu-cau-tieng-anh.html",
-  "goc-tieng-anh-hoc-phrasal-verbs-thong-dung.html",
-  "goc-tieng-anh-cau-bi-dong-trong-moi-truong-lam-viec.html",
-  "goc-tieng-anh-cach-xin-loi-va-phan-hoi-loi-xin-loi.html",
-  "goc-tieng-anh-nghe-chu-dong-trong-15-phut.html",
-  "goc-tieng-anh-phan-biet-fact-va-opinion.html",
-  "goc-tieng-anh-tu-kiem-tra-loi-truoc-khi-gui-email.html",
-  "goc-tieng-anh-tranh-bay-quan-ly-thoi-gian.html",
-  "goc-tieng-anh-cach-chuan-bi-truoc-buoi-hoc-thu.html",
-  "goc-tieng-anh-cach-luu-lai-cau-mau-huu-ich.html",
-  "goc-tieng-anh-ke-hoach-tu-ghi-am-va-sua-phat-am.html",
-  "goc-tieng-anh-tranh-hoc-tu-vung-khong-co-ngu-canh.html",
-  "goc-tieng-anh-loi-trat-tu-tu-nguoi-viet-thuong-gap.html",
-  "goc-tieng-anh-luyen-noi-mot-minh-moi-ngay.html",
-  "goc-tieng-anh-danh-gia-tien-bo-ky-nang-nghe.html",
-  "goc-tieng-anh-tom-tat-doan-van-bang-tieng-anh.html",
-  "goc-tieng-anh-phat-trien-von-cau-cho-writing.html",
-  "goc-tieng-anh-vi-sao-bai-test-online-khong-thay-chung-chi.html",
-  "goc-tieng-anh-dau-hieu-cua-mot-lo-trinh-hoc-ro-rang.html",
-  "goc-tieng-anh-lo-trinh-tu-hoc-voi-cac-cong-cu-tren-website.html"
+  "khoa-hoc-tieng-anh-giao-tiep-bien-hoa.html",
+  "thay-tran-tieng-anh-giao-tiep-bien-hoa.html",
+  "danh-gia-tieng-anh-giao-tiep-bien-hoa.html",
+  "thu-vien-hoc-tieng-anh-giao-tiep-bien-hoa.html",
+  "bach-khoa-tieng-anh-tieng-anh-giao-tiep-bien-hoa.html",
+  "flashcards-tieng-anh-giao-tiep-bien-hoa.html",
+  "quiz-tieng-anh-giao-tiep-bien-hoa.html",
+  "ngu-phap-12-thi-tieng-anh-giao-tiep-bien-hoa.html",
+  "kiem-tra-trinh-do-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-tieng-anh-giao-tiep-bien-hoa.html",
+  "tieng-anh-vui-nhon-tieng-anh-giao-tiep-bien-hoa.html",
+  "hoi-dap-tieng-anh-giao-tiep-bien-hoa.html",
+  "lien-he-tieng-anh-giao-tiep-bien-hoa.html",
+  "khoa-hoc-anh-van-giao-tiep-tieng-anh-giao-tiep-bien-hoa.html",
+  "khoa-hoc-anh-van-giao-tiep-cho-nguoi-mat-goc-tieng-anh-giao-tiep-bien-hoa.html",
+  "khoa-hoc-tieng-anh-giao-tiep-cho-nguoi-di-lam-tieng-anh-giao-tiep-bien-hoa.html",
+  "khoa-hoc-van-pham-tieng-anh-giao-tiep-tieng-anh-giao-tiep-bien-hoa.html",
+  "khoa-hoc-anh-van-thuong-mai-tieng-anh-giao-tiep-bien-hoa.html",
+  "khoa-hoc-anh-van-phong-van-xin-viec-tieng-anh-giao-tiep-bien-hoa.html",
+  "khoa-hoc-anh-van-phong-van-xin-visa-my-tieng-anh-giao-tiep-bien-hoa.html",
+  "khoa-hoc-anh-van-du-lich-xuat-canh-tieng-anh-giao-tiep-bien-hoa.html",
+  "khoa-hoc-anh-van-chuyen-nganh-nails-tieng-anh-giao-tiep-bien-hoa.html",
+  "khoa-hoc-anh-van-giao-tiep-chuyen-nganh-ke-toan-tieng-anh-giao-tiep-bien-hoa.html",
+  "khoa-hoc-anh-van-giao-tiep-chuyen-nganh-nhan-su-tieng-anh-giao-tiep-bien-hoa.html",
+  "khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-ky-thuat-tieng-anh-giao-tiep-bien-hoa.html",
+  "khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-nha-hang-khach-san-tieng-anh-giao-tiep-bien-hoa.html",
+  "khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-tai-chinh-ngan-hang-tieng-anh-giao-tiep-bien-hoa.html",
+  "khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-ai-tieng-anh-giao-tiep-bien-hoa.html",
+  "khoa-hoc-vietnamese-for-foreigners-tieng-anh-giao-tiep-bien-hoa.html",
+  "thu-vien-hoc-giao-tiep-hang-ngay-tieng-anh-giao-tiep-bien-hoa.html",
+  "thu-vien-hoc-tieng-anh-cong-so-tieng-anh-giao-tiep-bien-hoa.html",
+  "thu-vien-hoc-qa-qc-nha-may-tieng-anh-giao-tiep-bien-hoa.html",
+  "thu-vien-hoc-phong-van-xin-viec-tieng-anh-giao-tiep-bien-hoa.html",
+  "thu-vien-hoc-tieng-anh-du-lich-tieng-anh-giao-tiep-bien-hoa.html",
+  "thu-vien-hoc-tieng-anh-nha-hang-tieng-anh-giao-tiep-bien-hoa.html",
+  "thu-vien-hoc-tieng-anh-nganh-nail-tieng-anh-giao-tiep-bien-hoa.html",
+  "thu-vien-hoc-tieng-anh-ban-hang-tieng-anh-giao-tiep-bien-hoa.html",
+  "thu-vien-hoc-business-english-tieng-anh-giao-tiep-bien-hoa.html",
+  "thu-vien-hoc-phat-am-phan-xa-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-luyen-am-cuoi-s-va-z-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-ghi-nho-10-tu-moi-moi-ngay-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-phan-biet-hien-tai-don-va-hien-tai-tiep-dien-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-mo-dau-cuoc-tro-chuyen-bang-tieng-anh-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-nghe-lay-y-chinh-truoc-khi-nghe-chi-tiet-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-skimming-doc-nhanh-tim-y-chinh-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-bo-cuc-email-tieng-anh-chuyen-nghiep-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-phan-bo-thoi-gian-khi-lam-bai-thi-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-xac-dinh-muc-tieu-truoc-khi-chon-trung-tam-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-tim-nhanh-mau-cau-trong-thu-vien-website-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-phan-biet-va-i-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-hoc-collocations-theo-chu-de-cong-viec-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-cach-dung-hien-tai-hoan-thanh-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-cach-yeu-cau-nhac-lai-lich-su-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-luyen-nghe-voi-transcript-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-scanning-tim-thong-tin-cu-the-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-viet-loi-yeu-cau-lich-su-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-chien-luoc-xu-ly-cau-hoi-trac-nghiem-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-nhung-cau-hoi-nen-hoi-khi-tu-van-khoa-hoc-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-cach-dung-flashcards-moi-ngay-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-phat-am-duoi-ed-dung-cach-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-phan-biet-make-va-do-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-khi-nao-dung-qua-khu-don-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-dien-dat-y-kien-va-dong-tinh-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-nghe-noi-am-trong-hoi-thoai-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-doan-nghia-tu-moi-qua-ngu-canh-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-cach-viet-email-follow-up-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-chuan-bi-ielts-tu-nen-tang-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-lop-hoc-giao-tiep-can-co-hoat-dong-gi-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-luyen-quiz-va-xem-lai-cau-sai-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-dat-trong-am-tu-hai-am-tiet-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-dung-flashcards-co-he-thong-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-12-thi-tieng-anh-qua-dong-thoi-gian-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-cach-tu-choi-loi-moi-kheo-leo-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-phan-biet-cac-con-so-khi-nghe-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-doc-email-tieng-anh-hieu-qua-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-dung-linking-words-trong-doan-van-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-toeic-listening-reading-do-gi-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-vai-tro-cua-phan-hoi-tu-giao-vien-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-theo-doi-tien-do-hoc-tren-website-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-noi-am-trong-cau-noi-tu-nhien-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-hoc-tu-vung-qua-cau-vi-du-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-cau-truc-cau-dieu-kien-co-ban-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-hoi-duong-va-chi-duong-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-luyen-nghe-tieng-anh-cong-so-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-nhan-dien-cau-chu-de-trong-doan-van-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-viet-doan-van-theo-cau-truc-peel-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-toefl-ibt-va-muc-tieu-hoc-thuat-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-hoc-nhom-hay-hoc-mot-kem-mot-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-tim-bai-viet-theo-tu-khoa-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-ngu-dieu-cau-hoi-yes-no-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-on-tu-theo-phuong-phap-lap-ngat-quang-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-so-sanh-hon-va-so-sanh-nhat-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-goi-mon-tai-nha-hang-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-nghe-nhieu-giong-tieng-anh-khac-nhau-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-doc-tin-tuc-tieng-anh-cho-nguoi-moi-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-tranh-loi-chia-thi-khi-viet-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-hieu-dung-khung-cefr-a1-c2-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-danh-gia-tien-bo-sau-moi-thang-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-ket-hop-thu-vien-va-luyen-noi-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-luyen-am-va-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-tu-vung-nha-may-va-qa-qc-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-menh-de-quan-he-who-which-that-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-giao-tiep-khi-goi-dien-thoai-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-chep-chinh-ta-ngan-de-tang-do-chinh-xac-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-tang-toc-do-doc-ma-van-hieu-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-viet-bao-cao-tien-do-ngan-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-phan-tich-loi-sau-moi-de-thi-thu-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-chon-lich-hoc-phu-hop-nguoi-di-lam-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-hoc-tren-dien-thoai-hieu-qua-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-phan-biet-va-t-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-tu-vung-khi-di-du-lich-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-gerund-va-infinitive-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-small-talk-noi-cong-so-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-cach-chon-toc-do-audio-phu-hop-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-ghi-chu-khi-doc-tai-lieu-dai-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-mo-ta-bieu-do-bang-tieng-anh-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-xay-dung-lich-on-thi-8-tuan-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-lop-hoc-theo-tinh-huong-thuc-te-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-tao-thoi-quen-hoc-15-phut-moi-ngay-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-nhip-dieu-cau-tieng-anh-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-hoc-phrasal-verbs-thong-dung-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-cau-bi-dong-trong-moi-truong-lam-viec-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-cach-xin-loi-va-phan-hoi-loi-xin-loi-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-nghe-chu-dong-trong-15-phut-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-phan-biet-fact-va-opinion-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-tu-kiem-tra-loi-truoc-khi-gui-email-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-tranh-bay-quan-ly-thoi-gian-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-cach-chuan-bi-truoc-buoi-hoc-thu-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-cach-luu-lai-cau-mau-huu-ich-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-ke-hoach-tu-ghi-am-va-sua-phat-am-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-tranh-hoc-tu-vung-khong-co-ngu-canh-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-loi-trat-tu-tu-nguoi-viet-thuong-gap-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-luyen-noi-mot-minh-moi-ngay-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-danh-gia-tien-bo-ky-nang-nghe-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-tom-tat-doan-van-bang-tieng-anh-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-phat-trien-von-cau-cho-writing-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-vi-sao-bai-test-online-khong-thay-chung-chi-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-dau-hieu-cua-mot-lo-trinh-hoc-ro-rang-tieng-anh-giao-tiep-bien-hoa.html",
+  "goc-tieng-anh-lo-trinh-tu-hoc-voi-cac-cong-cu-tren-website-tieng-anh-giao-tiep-bien-hoa.html"
  ],
  "pages": [
   {
    "file": "index.html",
    "path": "/",
-   "hash": "d150a6f8e9",
-   "lastmod": "2026-12-20"
+   "hash": "79231ac2d9",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "khoa-hoc.html",
-   "path": "/khoa-hoc",
-   "hash": "dc39672266",
-   "lastmod": "2026-12-20"
+   "file": "khoa-hoc-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/khoa-hoc-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "b696d33e85",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "thay-tran.html",
-   "path": "/thay-tran",
-   "hash": "d8c3f738d2",
-   "lastmod": "2026-12-20"
+   "file": "thay-tran-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/thay-tran-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "f97707f12e",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "danh-gia.html",
-   "path": "/danh-gia",
-   "hash": "4ab2accbc5",
-   "lastmod": "2026-12-20"
+   "file": "danh-gia-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/danh-gia-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "2e9af66b03",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "thu-vien-hoc.html",
-   "path": "/thu-vien-hoc",
-   "hash": "8f55f2eba0",
-   "lastmod": "2026-12-20"
+   "file": "thu-vien-hoc-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/thu-vien-hoc-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "d610cbbd8a",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "bach-khoa-tieng-anh.html",
-   "path": "/bach-khoa-tieng-anh",
-   "hash": "e48781ee55",
-   "lastmod": "2026-12-20"
+   "file": "bach-khoa-tieng-anh-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/bach-khoa-tieng-anh-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "22aae5c23c",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "flashcards.html",
-   "path": "/flashcards",
-   "hash": "e05e951e84",
-   "lastmod": "2026-12-20"
+   "file": "flashcards-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/flashcards-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "7998718602",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "quiz.html",
-   "path": "/quiz",
-   "hash": "778746ca8d",
-   "lastmod": "2026-12-20"
+   "file": "quiz-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/quiz-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "1a964951cc",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "ngu-phap-12-thi.html",
-   "path": "/ngu-phap-12-thi",
-   "hash": "2cfc8020b4",
-   "lastmod": "2026-12-20"
+   "file": "ngu-phap-12-thi-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/ngu-phap-12-thi-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "a67a587eeb",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "kiem-tra-trinh-do.html",
-   "path": "/kiem-tra-trinh-do",
-   "hash": "175dc1b95c",
-   "lastmod": "2026-12-20"
+   "file": "kiem-tra-trinh-do-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/kiem-tra-trinh-do-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "7d7e791915",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh.html",
-   "path": "/goc-tieng-anh",
-   "hash": "e3ffd9f18b",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "d8ee54e021",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "tieng-anh-vui-nhon.html",
-   "path": "/tieng-anh-vui-nhon",
-   "hash": "fbee810146",
-   "lastmod": "2026-12-20"
+   "file": "tieng-anh-vui-nhon-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/tieng-anh-vui-nhon-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "e5a3afdce2",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "hoi-dap.html",
-   "path": "/hoi-dap",
-   "hash": "f817fe2b06",
-   "lastmod": "2026-12-20"
+   "file": "hoi-dap-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/hoi-dap-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "1d48e93fde",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "lien-he.html",
-   "path": "/lien-he",
-   "hash": "40b0a6eb8f",
-   "lastmod": "2026-12-20"
+   "file": "lien-he-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/lien-he-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "e14db5de89",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "khoa-hoc-anh-van-giao-tiep.html",
-   "path": "/khoa-hoc-anh-van-giao-tiep",
-   "hash": "4a8d2e1ceb",
-   "lastmod": "2026-12-20"
+   "file": "khoa-hoc-anh-van-giao-tiep-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/khoa-hoc-anh-van-giao-tiep-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "0620e248b7",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "khoa-hoc-anh-van-giao-tiep-cho-nguoi-mat-goc.html",
-   "path": "/khoa-hoc-anh-van-giao-tiep-cho-nguoi-mat-goc",
-   "hash": "0d0c36a700",
-   "lastmod": "2026-12-20"
+   "file": "khoa-hoc-anh-van-giao-tiep-cho-nguoi-mat-goc-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/khoa-hoc-anh-van-giao-tiep-cho-nguoi-mat-goc-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "ead6208096",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "khoa-hoc-tieng-anh-giao-tiep-cho-nguoi-di-lam.html",
-   "path": "/khoa-hoc-tieng-anh-giao-tiep-cho-nguoi-di-lam",
-   "hash": "725229507f",
-   "lastmod": "2026-12-20"
+   "file": "khoa-hoc-tieng-anh-giao-tiep-cho-nguoi-di-lam-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/khoa-hoc-tieng-anh-giao-tiep-cho-nguoi-di-lam-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "92789a7817",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "khoa-hoc-van-pham-tieng-anh-giao-tiep.html",
-   "path": "/khoa-hoc-van-pham-tieng-anh-giao-tiep",
-   "hash": "52c4888e73",
-   "lastmod": "2026-12-20"
+   "file": "khoa-hoc-van-pham-tieng-anh-giao-tiep-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/khoa-hoc-van-pham-tieng-anh-giao-tiep-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "fd64c4f1e1",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "khoa-hoc-anh-van-thuong-mai.html",
-   "path": "/khoa-hoc-anh-van-thuong-mai",
-   "hash": "34e12abecc",
-   "lastmod": "2026-12-20"
+   "file": "khoa-hoc-anh-van-thuong-mai-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/khoa-hoc-anh-van-thuong-mai-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "27416104f0",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "khoa-hoc-anh-van-phong-van-xin-viec.html",
-   "path": "/khoa-hoc-anh-van-phong-van-xin-viec",
-   "hash": "420f7443e4",
-   "lastmod": "2026-12-20"
+   "file": "khoa-hoc-anh-van-phong-van-xin-viec-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/khoa-hoc-anh-van-phong-van-xin-viec-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "b9d2392343",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "khoa-hoc-anh-van-phong-van-xin-visa-my.html",
-   "path": "/khoa-hoc-anh-van-phong-van-xin-visa-my",
-   "hash": "f69ae90ad6",
-   "lastmod": "2026-12-20"
+   "file": "khoa-hoc-anh-van-phong-van-xin-visa-my-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/khoa-hoc-anh-van-phong-van-xin-visa-my-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "10bc27daa0",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "khoa-hoc-anh-van-du-lich-xuat-canh.html",
-   "path": "/khoa-hoc-anh-van-du-lich-xuat-canh",
-   "hash": "29385d954c",
-   "lastmod": "2026-12-20"
+   "file": "khoa-hoc-anh-van-du-lich-xuat-canh-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/khoa-hoc-anh-van-du-lich-xuat-canh-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "4432e28c27",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "khoa-hoc-anh-van-chuyen-nganh-nails.html",
-   "path": "/khoa-hoc-anh-van-chuyen-nganh-nails",
-   "hash": "483c4087d3",
-   "lastmod": "2026-12-20"
+   "file": "khoa-hoc-anh-van-chuyen-nganh-nails-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/khoa-hoc-anh-van-chuyen-nganh-nails-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "6801a88eb5",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "khoa-hoc-anh-van-giao-tiep-chuyen-nganh-ke-toan.html",
-   "path": "/khoa-hoc-anh-van-giao-tiep-chuyen-nganh-ke-toan",
-   "hash": "6b46e50f38",
-   "lastmod": "2026-12-20"
+   "file": "khoa-hoc-anh-van-giao-tiep-chuyen-nganh-ke-toan-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/khoa-hoc-anh-van-giao-tiep-chuyen-nganh-ke-toan-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "d636a25e5d",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "khoa-hoc-anh-van-giao-tiep-chuyen-nganh-nhan-su.html",
-   "path": "/khoa-hoc-anh-van-giao-tiep-chuyen-nganh-nhan-su",
-   "hash": "28aee36176",
-   "lastmod": "2026-12-20"
+   "file": "khoa-hoc-anh-van-giao-tiep-chuyen-nganh-nhan-su-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/khoa-hoc-anh-van-giao-tiep-chuyen-nganh-nhan-su-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "706a1a3ca4",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-ky-thuat.html",
-   "path": "/khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-ky-thuat",
-   "hash": "bdd78577f7",
-   "lastmod": "2026-12-20"
+   "file": "khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-ky-thuat-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-ky-thuat-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "b8d2cf197e",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-nha-hang-khach-san.html",
-   "path": "/khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-nha-hang-khach-san",
-   "hash": "1968677f78",
-   "lastmod": "2026-12-20"
+   "file": "khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-nha-hang-khach-san-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-nha-hang-khach-san-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "92755374fc",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-tai-chinh-ngan-hang.html",
-   "path": "/khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-tai-chinh-ngan-hang",
-   "hash": "362fcc6f22",
-   "lastmod": "2026-12-20"
+   "file": "khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-tai-chinh-ngan-hang-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-tai-chinh-ngan-hang-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "3c1acd3176",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-ai.html",
-   "path": "/khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-ai",
-   "hash": "930e0b1f0b",
-   "lastmod": "2026-12-20"
+   "file": "khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-ai-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/khoa-hoc-tieng-anh-giao-tiep-chuyen-nganh-ai-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "6206e7b2be",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "khoa-hoc-vietnamese-for-foreigners.html",
-   "path": "/khoa-hoc-vietnamese-for-foreigners",
-   "hash": "88329d1274",
-   "lastmod": "2026-12-20"
+   "file": "khoa-hoc-vietnamese-for-foreigners-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/khoa-hoc-vietnamese-for-foreigners-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "22ae597606",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "thu-vien-hoc-giao-tiep-hang-ngay.html",
-   "path": "/thu-vien-hoc-giao-tiep-hang-ngay",
-   "hash": "9c6bb495a0",
-   "lastmod": "2026-12-20"
+   "file": "thu-vien-hoc-giao-tiep-hang-ngay-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/thu-vien-hoc-giao-tiep-hang-ngay-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "f891f830ea",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "thu-vien-hoc-tieng-anh-cong-so.html",
-   "path": "/thu-vien-hoc-tieng-anh-cong-so",
-   "hash": "f85c986dd2",
-   "lastmod": "2026-12-20"
+   "file": "thu-vien-hoc-tieng-anh-cong-so-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/thu-vien-hoc-tieng-anh-cong-so-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "be7f6b6f92",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "thu-vien-hoc-qa-qc-nha-may.html",
-   "path": "/thu-vien-hoc-qa-qc-nha-may",
-   "hash": "45aac40e65",
-   "lastmod": "2026-12-20"
+   "file": "thu-vien-hoc-qa-qc-nha-may-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/thu-vien-hoc-qa-qc-nha-may-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "b26fe3a792",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "thu-vien-hoc-phong-van-xin-viec.html",
-   "path": "/thu-vien-hoc-phong-van-xin-viec",
-   "hash": "3f963eb01c",
-   "lastmod": "2026-12-20"
+   "file": "thu-vien-hoc-phong-van-xin-viec-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/thu-vien-hoc-phong-van-xin-viec-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "292e7a3b77",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "thu-vien-hoc-tieng-anh-du-lich.html",
-   "path": "/thu-vien-hoc-tieng-anh-du-lich",
-   "hash": "1804d6e5ed",
-   "lastmod": "2026-12-20"
+   "file": "thu-vien-hoc-tieng-anh-du-lich-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/thu-vien-hoc-tieng-anh-du-lich-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "a2daee1113",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "thu-vien-hoc-tieng-anh-nha-hang.html",
-   "path": "/thu-vien-hoc-tieng-anh-nha-hang",
-   "hash": "b72876d319",
-   "lastmod": "2026-12-20"
+   "file": "thu-vien-hoc-tieng-anh-nha-hang-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/thu-vien-hoc-tieng-anh-nha-hang-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "de1e2936eb",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "thu-vien-hoc-tieng-anh-nganh-nail.html",
-   "path": "/thu-vien-hoc-tieng-anh-nganh-nail",
-   "hash": "263c0760fa",
-   "lastmod": "2026-12-20"
+   "file": "thu-vien-hoc-tieng-anh-nganh-nail-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/thu-vien-hoc-tieng-anh-nganh-nail-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "e59c421c04",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "thu-vien-hoc-tieng-anh-ban-hang.html",
-   "path": "/thu-vien-hoc-tieng-anh-ban-hang",
-   "hash": "7d562eb861",
-   "lastmod": "2026-12-20"
+   "file": "thu-vien-hoc-tieng-anh-ban-hang-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/thu-vien-hoc-tieng-anh-ban-hang-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "cc65a8f493",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "thu-vien-hoc-business-english.html",
-   "path": "/thu-vien-hoc-business-english",
-   "hash": "5e38585edf",
-   "lastmod": "2026-12-20"
+   "file": "thu-vien-hoc-business-english-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/thu-vien-hoc-business-english-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "554e1976ef",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "thu-vien-hoc-phat-am-phan-xa.html",
-   "path": "/thu-vien-hoc-phat-am-phan-xa",
-   "hash": "e0c8618235",
-   "lastmod": "2026-12-20"
+   "file": "thu-vien-hoc-phat-am-phan-xa-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/thu-vien-hoc-phat-am-phan-xa-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "3f4a5d8d73",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-luyen-am-cuoi-s-va-z.html",
-   "path": "/goc-tieng-anh-luyen-am-cuoi-s-va-z",
-   "hash": "3a364da376",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-luyen-am-cuoi-s-va-z-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-luyen-am-cuoi-s-va-z-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "378df75946",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-ghi-nho-10-tu-moi-moi-ngay.html",
-   "path": "/goc-tieng-anh-ghi-nho-10-tu-moi-moi-ngay",
-   "hash": "b6edf277f2",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-ghi-nho-10-tu-moi-moi-ngay-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-ghi-nho-10-tu-moi-moi-ngay-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "554d35e9f6",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-phan-biet-hien-tai-don-va-hien-tai-tiep-dien.html",
-   "path": "/goc-tieng-anh-phan-biet-hien-tai-don-va-hien-tai-tiep-dien",
-   "hash": "039c1ca278",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-phan-biet-hien-tai-don-va-hien-tai-tiep-dien-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-phan-biet-hien-tai-don-va-hien-tai-tiep-dien-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "194eac93e2",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-mo-dau-cuoc-tro-chuyen-bang-tieng-anh.html",
-   "path": "/goc-tieng-anh-mo-dau-cuoc-tro-chuyen-bang-tieng-anh",
-   "hash": "71601a2d37",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-mo-dau-cuoc-tro-chuyen-bang-tieng-anh-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-mo-dau-cuoc-tro-chuyen-bang-tieng-anh-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "c11cf4ca51",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-nghe-lay-y-chinh-truoc-khi-nghe-chi-tiet.html",
-   "path": "/goc-tieng-anh-nghe-lay-y-chinh-truoc-khi-nghe-chi-tiet",
-   "hash": "efa628e043",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-nghe-lay-y-chinh-truoc-khi-nghe-chi-tiet-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-nghe-lay-y-chinh-truoc-khi-nghe-chi-tiet-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "3bb30ec35d",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-skimming-doc-nhanh-tim-y-chinh.html",
-   "path": "/goc-tieng-anh-skimming-doc-nhanh-tim-y-chinh",
-   "hash": "d97bb7297d",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-skimming-doc-nhanh-tim-y-chinh-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-skimming-doc-nhanh-tim-y-chinh-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "1fbe43a354",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-bo-cuc-email-tieng-anh-chuyen-nghiep.html",
-   "path": "/goc-tieng-anh-bo-cuc-email-tieng-anh-chuyen-nghiep",
-   "hash": "4e9d0dc32b",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-bo-cuc-email-tieng-anh-chuyen-nghiep-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-bo-cuc-email-tieng-anh-chuyen-nghiep-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "e34479a72c",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-phan-bo-thoi-gian-khi-lam-bai-thi.html",
-   "path": "/goc-tieng-anh-phan-bo-thoi-gian-khi-lam-bai-thi",
-   "hash": "837d6bbdc3",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-phan-bo-thoi-gian-khi-lam-bai-thi-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-phan-bo-thoi-gian-khi-lam-bai-thi-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "c74442ccd7",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-xac-dinh-muc-tieu-truoc-khi-chon-trung-tam.html",
-   "path": "/goc-tieng-anh-xac-dinh-muc-tieu-truoc-khi-chon-trung-tam",
-   "hash": "3537952c42",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-xac-dinh-muc-tieu-truoc-khi-chon-trung-tam-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-xac-dinh-muc-tieu-truoc-khi-chon-trung-tam-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "f4b2bb1c90",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-tim-nhanh-mau-cau-trong-thu-vien-website.html",
-   "path": "/goc-tieng-anh-tim-nhanh-mau-cau-trong-thu-vien-website",
-   "hash": "0731b299a4",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-tim-nhanh-mau-cau-trong-thu-vien-website-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-tim-nhanh-mau-cau-trong-thu-vien-website-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "523df42258",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-phan-biet-va-i.html",
-   "path": "/goc-tieng-anh-phan-biet-va-i",
-   "hash": "87a8f525da",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-phan-biet-va-i-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-phan-biet-va-i-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "4e7b13f913",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-hoc-collocations-theo-chu-de-cong-viec.html",
-   "path": "/goc-tieng-anh-hoc-collocations-theo-chu-de-cong-viec",
-   "hash": "d833dfb4bd",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-hoc-collocations-theo-chu-de-cong-viec-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-hoc-collocations-theo-chu-de-cong-viec-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "86def9bf48",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-cach-dung-hien-tai-hoan-thanh.html",
-   "path": "/goc-tieng-anh-cach-dung-hien-tai-hoan-thanh",
-   "hash": "35b820d2d1",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-cach-dung-hien-tai-hoan-thanh-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-cach-dung-hien-tai-hoan-thanh-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "c229df6144",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-cach-yeu-cau-nhac-lai-lich-su.html",
-   "path": "/goc-tieng-anh-cach-yeu-cau-nhac-lai-lich-su",
-   "hash": "858111c5a2",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-cach-yeu-cau-nhac-lai-lich-su-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-cach-yeu-cau-nhac-lai-lich-su-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "949924dc2f",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-luyen-nghe-voi-transcript.html",
-   "path": "/goc-tieng-anh-luyen-nghe-voi-transcript",
-   "hash": "9fe7edb6e0",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-luyen-nghe-voi-transcript-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-luyen-nghe-voi-transcript-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "91796808f8",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-scanning-tim-thong-tin-cu-the.html",
-   "path": "/goc-tieng-anh-scanning-tim-thong-tin-cu-the",
-   "hash": "8113862359",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-scanning-tim-thong-tin-cu-the-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-scanning-tim-thong-tin-cu-the-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "28b0b89e74",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-viet-loi-yeu-cau-lich-su.html",
-   "path": "/goc-tieng-anh-viet-loi-yeu-cau-lich-su",
-   "hash": "fd08bcef19",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-viet-loi-yeu-cau-lich-su-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-viet-loi-yeu-cau-lich-su-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "fdbd9200b2",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-chien-luoc-xu-ly-cau-hoi-trac-nghiem.html",
-   "path": "/goc-tieng-anh-chien-luoc-xu-ly-cau-hoi-trac-nghiem",
-   "hash": "736c446f66",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-chien-luoc-xu-ly-cau-hoi-trac-nghiem-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-chien-luoc-xu-ly-cau-hoi-trac-nghiem-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "89f40b50c4",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-nhung-cau-hoi-nen-hoi-khi-tu-van-khoa-hoc.html",
-   "path": "/goc-tieng-anh-nhung-cau-hoi-nen-hoi-khi-tu-van-khoa-hoc",
-   "hash": "1f2e1bdc11",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-nhung-cau-hoi-nen-hoi-khi-tu-van-khoa-hoc-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-nhung-cau-hoi-nen-hoi-khi-tu-van-khoa-hoc-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "4ddd2cc78f",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-cach-dung-flashcards-moi-ngay.html",
-   "path": "/goc-tieng-anh-cach-dung-flashcards-moi-ngay",
-   "hash": "454ad165d4",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-cach-dung-flashcards-moi-ngay-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-cach-dung-flashcards-moi-ngay-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "5d27e60def",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-phat-am-duoi-ed-dung-cach.html",
-   "path": "/goc-tieng-anh-phat-am-duoi-ed-dung-cach",
-   "hash": "0f6565b37c",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-phat-am-duoi-ed-dung-cach-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-phat-am-duoi-ed-dung-cach-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "3dc0563146",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-phan-biet-make-va-do.html",
-   "path": "/goc-tieng-anh-phan-biet-make-va-do",
-   "hash": "e4e38194fc",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-phan-biet-make-va-do-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-phan-biet-make-va-do-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "5a23a6e87d",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-khi-nao-dung-qua-khu-don.html",
-   "path": "/goc-tieng-anh-khi-nao-dung-qua-khu-don",
-   "hash": "136699eeb6",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-khi-nao-dung-qua-khu-don-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-khi-nao-dung-qua-khu-don-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "8ddfcb911f",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-dien-dat-y-kien-va-dong-tinh.html",
-   "path": "/goc-tieng-anh-dien-dat-y-kien-va-dong-tinh",
-   "hash": "69bb25b77f",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-dien-dat-y-kien-va-dong-tinh-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-dien-dat-y-kien-va-dong-tinh-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "4185c2216b",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-nghe-noi-am-trong-hoi-thoai.html",
-   "path": "/goc-tieng-anh-nghe-noi-am-trong-hoi-thoai",
-   "hash": "498b0306f0",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-nghe-noi-am-trong-hoi-thoai-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-nghe-noi-am-trong-hoi-thoai-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "a61a135202",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-doan-nghia-tu-moi-qua-ngu-canh.html",
-   "path": "/goc-tieng-anh-doan-nghia-tu-moi-qua-ngu-canh",
-   "hash": "ee03199e00",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-doan-nghia-tu-moi-qua-ngu-canh-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-doan-nghia-tu-moi-qua-ngu-canh-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "ed4b9eb816",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-cach-viet-email-follow-up.html",
-   "path": "/goc-tieng-anh-cach-viet-email-follow-up",
-   "hash": "203086666d",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-cach-viet-email-follow-up-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-cach-viet-email-follow-up-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "0f37d827f7",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-chuan-bi-ielts-tu-nen-tang.html",
-   "path": "/goc-tieng-anh-chuan-bi-ielts-tu-nen-tang",
-   "hash": "e91471b034",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-chuan-bi-ielts-tu-nen-tang-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-chuan-bi-ielts-tu-nen-tang-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "658736a8f1",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-lop-hoc-giao-tiep-can-co-hoat-dong-gi.html",
-   "path": "/goc-tieng-anh-lop-hoc-giao-tiep-can-co-hoat-dong-gi",
-   "hash": "447b6cbb85",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-lop-hoc-giao-tiep-can-co-hoat-dong-gi-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-lop-hoc-giao-tiep-can-co-hoat-dong-gi-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "59c5f5244d",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-luyen-quiz-va-xem-lai-cau-sai.html",
-   "path": "/goc-tieng-anh-luyen-quiz-va-xem-lai-cau-sai",
-   "hash": "93c6b7de9e",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-luyen-quiz-va-xem-lai-cau-sai-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-luyen-quiz-va-xem-lai-cau-sai-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "1ea8ba4117",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-dat-trong-am-tu-hai-am-tiet.html",
-   "path": "/goc-tieng-anh-dat-trong-am-tu-hai-am-tiet",
-   "hash": "fe62ff2012",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-dat-trong-am-tu-hai-am-tiet-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-dat-trong-am-tu-hai-am-tiet-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "9996415733",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-dung-flashcards-co-he-thong.html",
-   "path": "/goc-tieng-anh-dung-flashcards-co-he-thong",
-   "hash": "9b1955fbc5",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-dung-flashcards-co-he-thong-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-dung-flashcards-co-he-thong-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "bfcf65b065",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-12-thi-tieng-anh-qua-dong-thoi-gian.html",
-   "path": "/goc-tieng-anh-12-thi-tieng-anh-qua-dong-thoi-gian",
-   "hash": "ab374fe6aa",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-12-thi-tieng-anh-qua-dong-thoi-gian-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-12-thi-tieng-anh-qua-dong-thoi-gian-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "3a8608a9aa",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-cach-tu-choi-loi-moi-kheo-leo.html",
-   "path": "/goc-tieng-anh-cach-tu-choi-loi-moi-kheo-leo",
-   "hash": "ee3f4639f4",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-cach-tu-choi-loi-moi-kheo-leo-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-cach-tu-choi-loi-moi-kheo-leo-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "17bcf019ac",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-phan-biet-cac-con-so-khi-nghe.html",
-   "path": "/goc-tieng-anh-phan-biet-cac-con-so-khi-nghe",
-   "hash": "098d37d521",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-phan-biet-cac-con-so-khi-nghe-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-phan-biet-cac-con-so-khi-nghe-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "254842ab0b",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-doc-email-tieng-anh-hieu-qua.html",
-   "path": "/goc-tieng-anh-doc-email-tieng-anh-hieu-qua",
-   "hash": "e5199dd70a",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-doc-email-tieng-anh-hieu-qua-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-doc-email-tieng-anh-hieu-qua-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "6f3cb261cc",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-dung-linking-words-trong-doan-van.html",
-   "path": "/goc-tieng-anh-dung-linking-words-trong-doan-van",
-   "hash": "4164a4cd04",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-dung-linking-words-trong-doan-van-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-dung-linking-words-trong-doan-van-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "fb6a3d28cf",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-toeic-listening-reading-do-gi.html",
-   "path": "/goc-tieng-anh-toeic-listening-reading-do-gi",
-   "hash": "eda59c3d95",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-toeic-listening-reading-do-gi-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-toeic-listening-reading-do-gi-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "b41716eb08",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-vai-tro-cua-phan-hoi-tu-giao-vien.html",
-   "path": "/goc-tieng-anh-vai-tro-cua-phan-hoi-tu-giao-vien",
-   "hash": "b32f9ab17f",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-vai-tro-cua-phan-hoi-tu-giao-vien-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-vai-tro-cua-phan-hoi-tu-giao-vien-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "0847bff5f4",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-theo-doi-tien-do-hoc-tren-website.html",
-   "path": "/goc-tieng-anh-theo-doi-tien-do-hoc-tren-website",
-   "hash": "7b501b02a9",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-theo-doi-tien-do-hoc-tren-website-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-theo-doi-tien-do-hoc-tren-website-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "351d23b4b9",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-noi-am-trong-cau-noi-tu-nhien.html",
-   "path": "/goc-tieng-anh-noi-am-trong-cau-noi-tu-nhien",
-   "hash": "85e117073f",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-noi-am-trong-cau-noi-tu-nhien-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-noi-am-trong-cau-noi-tu-nhien-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "3442979e41",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-hoc-tu-vung-qua-cau-vi-du.html",
-   "path": "/goc-tieng-anh-hoc-tu-vung-qua-cau-vi-du",
-   "hash": "e3146478d3",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-hoc-tu-vung-qua-cau-vi-du-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-hoc-tu-vung-qua-cau-vi-du-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "3b9f788fc5",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-cau-truc-cau-dieu-kien-co-ban.html",
-   "path": "/goc-tieng-anh-cau-truc-cau-dieu-kien-co-ban",
-   "hash": "348f9ff952",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-cau-truc-cau-dieu-kien-co-ban-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-cau-truc-cau-dieu-kien-co-ban-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "e5184fb140",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-hoi-duong-va-chi-duong.html",
-   "path": "/goc-tieng-anh-hoi-duong-va-chi-duong",
-   "hash": "ebe7fc1795",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-hoi-duong-va-chi-duong-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-hoi-duong-va-chi-duong-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "148892168c",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-luyen-nghe-tieng-anh-cong-so.html",
-   "path": "/goc-tieng-anh-luyen-nghe-tieng-anh-cong-so",
-   "hash": "5cb2f8d3a1",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-luyen-nghe-tieng-anh-cong-so-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-luyen-nghe-tieng-anh-cong-so-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "9f14069e67",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-nhan-dien-cau-chu-de-trong-doan-van.html",
-   "path": "/goc-tieng-anh-nhan-dien-cau-chu-de-trong-doan-van",
-   "hash": "2cd4dd9d2f",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-nhan-dien-cau-chu-de-trong-doan-van-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-nhan-dien-cau-chu-de-trong-doan-van-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "105b4a4297",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-viet-doan-van-theo-cau-truc-peel.html",
-   "path": "/goc-tieng-anh-viet-doan-van-theo-cau-truc-peel",
-   "hash": "e3ab7a5949",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-viet-doan-van-theo-cau-truc-peel-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-viet-doan-van-theo-cau-truc-peel-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "1038a17101",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-toefl-ibt-va-muc-tieu-hoc-thuat.html",
-   "path": "/goc-tieng-anh-toefl-ibt-va-muc-tieu-hoc-thuat",
-   "hash": "1fb356e6f6",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-toefl-ibt-va-muc-tieu-hoc-thuat-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-toefl-ibt-va-muc-tieu-hoc-thuat-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "c6eb413ddb",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-hoc-nhom-hay-hoc-mot-kem-mot.html",
-   "path": "/goc-tieng-anh-hoc-nhom-hay-hoc-mot-kem-mot",
-   "hash": "503b83281f",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-hoc-nhom-hay-hoc-mot-kem-mot-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-hoc-nhom-hay-hoc-mot-kem-mot-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "0003c0c01c",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-tim-bai-viet-theo-tu-khoa.html",
-   "path": "/goc-tieng-anh-tim-bai-viet-theo-tu-khoa",
-   "hash": "f02f24c494",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-tim-bai-viet-theo-tu-khoa-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-tim-bai-viet-theo-tu-khoa-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "39e774b4d1",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-ngu-dieu-cau-hoi-yes-no.html",
-   "path": "/goc-tieng-anh-ngu-dieu-cau-hoi-yes-no",
-   "hash": "9fb5c03f71",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-ngu-dieu-cau-hoi-yes-no-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-ngu-dieu-cau-hoi-yes-no-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "857fab3ac8",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-on-tu-theo-phuong-phap-lap-ngat-quang.html",
-   "path": "/goc-tieng-anh-on-tu-theo-phuong-phap-lap-ngat-quang",
-   "hash": "46c4b27f0a",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-on-tu-theo-phuong-phap-lap-ngat-quang-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-on-tu-theo-phuong-phap-lap-ngat-quang-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "01c2a5c5df",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-so-sanh-hon-va-so-sanh-nhat.html",
-   "path": "/goc-tieng-anh-so-sanh-hon-va-so-sanh-nhat",
-   "hash": "83e5ab5ec2",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-so-sanh-hon-va-so-sanh-nhat-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-so-sanh-hon-va-so-sanh-nhat-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "7ba1818775",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-goi-mon-tai-nha-hang.html",
-   "path": "/goc-tieng-anh-goi-mon-tai-nha-hang",
-   "hash": "45af969db1",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-goi-mon-tai-nha-hang-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-goi-mon-tai-nha-hang-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "d53142ba55",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-nghe-nhieu-giong-tieng-anh-khac-nhau.html",
-   "path": "/goc-tieng-anh-nghe-nhieu-giong-tieng-anh-khac-nhau",
-   "hash": "cdc4a4d5ae",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-nghe-nhieu-giong-tieng-anh-khac-nhau-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-nghe-nhieu-giong-tieng-anh-khac-nhau-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "118c5db281",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-doc-tin-tuc-tieng-anh-cho-nguoi-moi.html",
-   "path": "/goc-tieng-anh-doc-tin-tuc-tieng-anh-cho-nguoi-moi",
-   "hash": "dc9c61c277",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-doc-tin-tuc-tieng-anh-cho-nguoi-moi-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-doc-tin-tuc-tieng-anh-cho-nguoi-moi-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "469a7aaee0",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-tranh-loi-chia-thi-khi-viet.html",
-   "path": "/goc-tieng-anh-tranh-loi-chia-thi-khi-viet",
-   "hash": "8d001bfa4c",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-tranh-loi-chia-thi-khi-viet-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-tranh-loi-chia-thi-khi-viet-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "63fdb1ba36",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-hieu-dung-khung-cefr-a1-c2.html",
-   "path": "/goc-tieng-anh-hieu-dung-khung-cefr-a1-c2",
-   "hash": "e33f964411",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-hieu-dung-khung-cefr-a1-c2-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-hieu-dung-khung-cefr-a1-c2-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "e7a6ff105f",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-danh-gia-tien-bo-sau-moi-thang.html",
-   "path": "/goc-tieng-anh-danh-gia-tien-bo-sau-moi-thang",
-   "hash": "9981d41694",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-danh-gia-tien-bo-sau-moi-thang-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-danh-gia-tien-bo-sau-moi-thang-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "42f3782ded",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-ket-hop-thu-vien-va-luyen-noi.html",
-   "path": "/goc-tieng-anh-ket-hop-thu-vien-va-luyen-noi",
-   "hash": "5313bd25c3",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-ket-hop-thu-vien-va-luyen-noi-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-ket-hop-thu-vien-va-luyen-noi-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "722bbc40d8",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-luyen-am-va.html",
-   "path": "/goc-tieng-anh-luyen-am-va",
-   "hash": "d1b6239006",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-luyen-am-va-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-luyen-am-va-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "ab9b7175df",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-tu-vung-nha-may-va-qa-qc.html",
-   "path": "/goc-tieng-anh-tu-vung-nha-may-va-qa-qc",
-   "hash": "32e3bdc11b",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-tu-vung-nha-may-va-qa-qc-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-tu-vung-nha-may-va-qa-qc-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "d517018d0d",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-menh-de-quan-he-who-which-that.html",
-   "path": "/goc-tieng-anh-menh-de-quan-he-who-which-that",
-   "hash": "13170d03cc",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-menh-de-quan-he-who-which-that-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-menh-de-quan-he-who-which-that-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "5e0517c016",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-giao-tiep-khi-goi-dien-thoai.html",
-   "path": "/goc-tieng-anh-giao-tiep-khi-goi-dien-thoai",
-   "hash": "f22d3df733",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-giao-tiep-khi-goi-dien-thoai-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-giao-tiep-khi-goi-dien-thoai-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "db20196e81",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-chep-chinh-ta-ngan-de-tang-do-chinh-xac.html",
-   "path": "/goc-tieng-anh-chep-chinh-ta-ngan-de-tang-do-chinh-xac",
-   "hash": "1070d0420f",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-chep-chinh-ta-ngan-de-tang-do-chinh-xac-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-chep-chinh-ta-ngan-de-tang-do-chinh-xac-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "49a2dc47b6",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-tang-toc-do-doc-ma-van-hieu.html",
-   "path": "/goc-tieng-anh-tang-toc-do-doc-ma-van-hieu",
-   "hash": "811237340e",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-tang-toc-do-doc-ma-van-hieu-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-tang-toc-do-doc-ma-van-hieu-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "e9aa7a3e40",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-viet-bao-cao-tien-do-ngan.html",
-   "path": "/goc-tieng-anh-viet-bao-cao-tien-do-ngan",
-   "hash": "15ed124aeb",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-viet-bao-cao-tien-do-ngan-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-viet-bao-cao-tien-do-ngan-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "b017e27699",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-phan-tich-loi-sau-moi-de-thi-thu.html",
-   "path": "/goc-tieng-anh-phan-tich-loi-sau-moi-de-thi-thu",
-   "hash": "3f55a4b2c3",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-phan-tich-loi-sau-moi-de-thi-thu-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-phan-tich-loi-sau-moi-de-thi-thu-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "7f23348f7c",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-chon-lich-hoc-phu-hop-nguoi-di-lam.html",
-   "path": "/goc-tieng-anh-chon-lich-hoc-phu-hop-nguoi-di-lam",
-   "hash": "9de401d8c4",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-chon-lich-hoc-phu-hop-nguoi-di-lam-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-chon-lich-hoc-phu-hop-nguoi-di-lam-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "33a8329e65",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-hoc-tren-dien-thoai-hieu-qua.html",
-   "path": "/goc-tieng-anh-hoc-tren-dien-thoai-hieu-qua",
-   "hash": "dacc90302f",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-hoc-tren-dien-thoai-hieu-qua-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-hoc-tren-dien-thoai-hieu-qua-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "75a650db77",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-phan-biet-va-t.html",
-   "path": "/goc-tieng-anh-phan-biet-va-t",
-   "hash": "45ba732711",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-phan-biet-va-t-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-phan-biet-va-t-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "10024cf619",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-tu-vung-khi-di-du-lich.html",
-   "path": "/goc-tieng-anh-tu-vung-khi-di-du-lich",
-   "hash": "6600638f83",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-tu-vung-khi-di-du-lich-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-tu-vung-khi-di-du-lich-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "e90813355f",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-gerund-va-infinitive.html",
-   "path": "/goc-tieng-anh-gerund-va-infinitive",
-   "hash": "c87802d32f",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-gerund-va-infinitive-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-gerund-va-infinitive-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "d80b2d200e",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-small-talk-noi-cong-so.html",
-   "path": "/goc-tieng-anh-small-talk-noi-cong-so",
-   "hash": "be91121c74",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-small-talk-noi-cong-so-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-small-talk-noi-cong-so-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "122769c0b5",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-cach-chon-toc-do-audio-phu-hop.html",
-   "path": "/goc-tieng-anh-cach-chon-toc-do-audio-phu-hop",
-   "hash": "5e948cac75",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-cach-chon-toc-do-audio-phu-hop-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-cach-chon-toc-do-audio-phu-hop-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "37f86449a8",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-ghi-chu-khi-doc-tai-lieu-dai.html",
-   "path": "/goc-tieng-anh-ghi-chu-khi-doc-tai-lieu-dai",
-   "hash": "bb4ba5a2b0",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-ghi-chu-khi-doc-tai-lieu-dai-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-ghi-chu-khi-doc-tai-lieu-dai-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "b3acc4555b",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-mo-ta-bieu-do-bang-tieng-anh.html",
-   "path": "/goc-tieng-anh-mo-ta-bieu-do-bang-tieng-anh",
-   "hash": "a1020d20c8",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-mo-ta-bieu-do-bang-tieng-anh-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-mo-ta-bieu-do-bang-tieng-anh-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "5583ec0391",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-xay-dung-lich-on-thi-8-tuan.html",
-   "path": "/goc-tieng-anh-xay-dung-lich-on-thi-8-tuan",
-   "hash": "a1c36579e6",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-xay-dung-lich-on-thi-8-tuan-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-xay-dung-lich-on-thi-8-tuan-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "874172b00b",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-lop-hoc-theo-tinh-huong-thuc-te.html",
-   "path": "/goc-tieng-anh-lop-hoc-theo-tinh-huong-thuc-te",
-   "hash": "633466125f",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-lop-hoc-theo-tinh-huong-thuc-te-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-lop-hoc-theo-tinh-huong-thuc-te-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "ded7ac9793",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-tao-thoi-quen-hoc-15-phut-moi-ngay.html",
-   "path": "/goc-tieng-anh-tao-thoi-quen-hoc-15-phut-moi-ngay",
-   "hash": "d02e838757",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-tao-thoi-quen-hoc-15-phut-moi-ngay-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-tao-thoi-quen-hoc-15-phut-moi-ngay-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "18aff319b6",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-nhip-dieu-cau-tieng-anh.html",
-   "path": "/goc-tieng-anh-nhip-dieu-cau-tieng-anh",
-   "hash": "39ee1f357d",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-nhip-dieu-cau-tieng-anh-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-nhip-dieu-cau-tieng-anh-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "4c4805b5c6",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-hoc-phrasal-verbs-thong-dung.html",
-   "path": "/goc-tieng-anh-hoc-phrasal-verbs-thong-dung",
-   "hash": "d2e441f047",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-hoc-phrasal-verbs-thong-dung-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-hoc-phrasal-verbs-thong-dung-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "a27db57edd",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-cau-bi-dong-trong-moi-truong-lam-viec.html",
-   "path": "/goc-tieng-anh-cau-bi-dong-trong-moi-truong-lam-viec",
-   "hash": "f74e374d40",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-cau-bi-dong-trong-moi-truong-lam-viec-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-cau-bi-dong-trong-moi-truong-lam-viec-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "fad6840c11",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-cach-xin-loi-va-phan-hoi-loi-xin-loi.html",
-   "path": "/goc-tieng-anh-cach-xin-loi-va-phan-hoi-loi-xin-loi",
-   "hash": "2f90c5e9af",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-cach-xin-loi-va-phan-hoi-loi-xin-loi-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-cach-xin-loi-va-phan-hoi-loi-xin-loi-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "9bba7973e9",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-nghe-chu-dong-trong-15-phut.html",
-   "path": "/goc-tieng-anh-nghe-chu-dong-trong-15-phut",
-   "hash": "81c7b311b8",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-nghe-chu-dong-trong-15-phut-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-nghe-chu-dong-trong-15-phut-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "6c3aaffa2f",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-phan-biet-fact-va-opinion.html",
-   "path": "/goc-tieng-anh-phan-biet-fact-va-opinion",
-   "hash": "be628be995",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-phan-biet-fact-va-opinion-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-phan-biet-fact-va-opinion-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "9381cc8405",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-tu-kiem-tra-loi-truoc-khi-gui-email.html",
-   "path": "/goc-tieng-anh-tu-kiem-tra-loi-truoc-khi-gui-email",
-   "hash": "7d6a304e24",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-tu-kiem-tra-loi-truoc-khi-gui-email-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-tu-kiem-tra-loi-truoc-khi-gui-email-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "34d9734566",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-tranh-bay-quan-ly-thoi-gian.html",
-   "path": "/goc-tieng-anh-tranh-bay-quan-ly-thoi-gian",
-   "hash": "3fd2ffbead",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-tranh-bay-quan-ly-thoi-gian-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-tranh-bay-quan-ly-thoi-gian-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "50031e5196",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-cach-chuan-bi-truoc-buoi-hoc-thu.html",
-   "path": "/goc-tieng-anh-cach-chuan-bi-truoc-buoi-hoc-thu",
-   "hash": "9737b2739c",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-cach-chuan-bi-truoc-buoi-hoc-thu-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-cach-chuan-bi-truoc-buoi-hoc-thu-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "509c4ae9d1",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-cach-luu-lai-cau-mau-huu-ich.html",
-   "path": "/goc-tieng-anh-cach-luu-lai-cau-mau-huu-ich",
-   "hash": "ff876a63d5",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-cach-luu-lai-cau-mau-huu-ich-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-cach-luu-lai-cau-mau-huu-ich-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "4aa4c9a9a1",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-ke-hoach-tu-ghi-am-va-sua-phat-am.html",
-   "path": "/goc-tieng-anh-ke-hoach-tu-ghi-am-va-sua-phat-am",
-   "hash": "801a74d99d",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-ke-hoach-tu-ghi-am-va-sua-phat-am-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-ke-hoach-tu-ghi-am-va-sua-phat-am-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "b357a75099",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-tranh-hoc-tu-vung-khong-co-ngu-canh.html",
-   "path": "/goc-tieng-anh-tranh-hoc-tu-vung-khong-co-ngu-canh",
-   "hash": "27b415401f",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-tranh-hoc-tu-vung-khong-co-ngu-canh-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-tranh-hoc-tu-vung-khong-co-ngu-canh-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "f241fdc9a1",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-loi-trat-tu-tu-nguoi-viet-thuong-gap.html",
-   "path": "/goc-tieng-anh-loi-trat-tu-tu-nguoi-viet-thuong-gap",
-   "hash": "54e3f9f25e",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-loi-trat-tu-tu-nguoi-viet-thuong-gap-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-loi-trat-tu-tu-nguoi-viet-thuong-gap-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "8ecf2f6713",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-luyen-noi-mot-minh-moi-ngay.html",
-   "path": "/goc-tieng-anh-luyen-noi-mot-minh-moi-ngay",
-   "hash": "4ff9befc45",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-luyen-noi-mot-minh-moi-ngay-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-luyen-noi-mot-minh-moi-ngay-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "f5ef7300c5",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-danh-gia-tien-bo-ky-nang-nghe.html",
-   "path": "/goc-tieng-anh-danh-gia-tien-bo-ky-nang-nghe",
-   "hash": "67993216d8",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-danh-gia-tien-bo-ky-nang-nghe-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-danh-gia-tien-bo-ky-nang-nghe-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "35bd1aeb44",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-tom-tat-doan-van-bang-tieng-anh.html",
-   "path": "/goc-tieng-anh-tom-tat-doan-van-bang-tieng-anh",
-   "hash": "f1931e2c19",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-tom-tat-doan-van-bang-tieng-anh-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-tom-tat-doan-van-bang-tieng-anh-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "88c15408da",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-phat-trien-von-cau-cho-writing.html",
-   "path": "/goc-tieng-anh-phat-trien-von-cau-cho-writing",
-   "hash": "b754eaa8a9",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-phat-trien-von-cau-cho-writing-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-phat-trien-von-cau-cho-writing-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "89c6bd0630",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-vi-sao-bai-test-online-khong-thay-chung-chi.html",
-   "path": "/goc-tieng-anh-vi-sao-bai-test-online-khong-thay-chung-chi",
-   "hash": "f566d80e24",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-vi-sao-bai-test-online-khong-thay-chung-chi-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-vi-sao-bai-test-online-khong-thay-chung-chi-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "a15350cf85",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-dau-hieu-cua-mot-lo-trinh-hoc-ro-rang.html",
-   "path": "/goc-tieng-anh-dau-hieu-cua-mot-lo-trinh-hoc-ro-rang",
-   "hash": "5af72854b9",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-dau-hieu-cua-mot-lo-trinh-hoc-ro-rang-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-dau-hieu-cua-mot-lo-trinh-hoc-ro-rang-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "b1fcd7f825",
+   "lastmod": "2026-12-25"
   },
   {
-   "file": "goc-tieng-anh-lo-trinh-tu-hoc-voi-cac-cong-cu-tren-website.html",
-   "path": "/goc-tieng-anh-lo-trinh-tu-hoc-voi-cac-cong-cu-tren-website",
-   "hash": "2b46092b07",
-   "lastmod": "2026-12-20"
+   "file": "goc-tieng-anh-lo-trinh-tu-hoc-voi-cac-cong-cu-tren-website-tieng-anh-giao-tiep-bien-hoa.html",
+   "path": "/goc-tieng-anh-lo-trinh-tu-hoc-voi-cac-cong-cu-tren-website-tieng-anh-giao-tiep-bien-hoa",
+   "hash": "60887a9d04",
+   "lastmod": "2026-12-25"
   }
  ]
 }
