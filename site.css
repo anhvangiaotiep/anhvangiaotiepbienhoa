@@ -214,8 +214,8 @@
 @media(max-width:640px){.google-map-embed iframe{height:360px}}
 
 /* FINAL COURSE PROGRAMS PRESENTATION */
-.navlinks a[href="/khoa-hoc"]{color:#fff;background:linear-gradient(135deg,#0757a6,#1684dc);padding:9px 15px;border-radius:999px;font-weight:900;box-shadow:0 5px 16px rgba(14,101,181,.25)}
-.navlinks a[href="/khoa-hoc"]:hover{color:#fff;transform:translateY(-1px)}
+.navlinks a[href="/khoa-hoc-tieng-anh-giao-tiep-bien-hoa"]{color:#fff;background:linear-gradient(135deg,#0757a6,#1684dc);padding:9px 15px;border-radius:999px;font-weight:900;box-shadow:0 5px 16px rgba(14,101,181,.25)}
+.navlinks a[href="/khoa-hoc-tieng-anh-giao-tiep-bien-hoa"]:hover{color:#fff;transform:translateY(-1px)}
 #courses{position:relative;background:linear-gradient(180deg,#eef6ff 0%,#f8fbff 58%,#fff 100%);padding-top:64px;padding-bottom:68px;scroll-margin-top:88px}
 #courses:before{content:"";position:absolute;inset:0 0 auto;height:6px;background:linear-gradient(90deg,#f6bd35,#1684dc,#16a085)}
 #courses .courses-topline{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
@@ -272,7 +272,7 @@
 .teacher-profile{background:#f3f7fb;padding:64px 0}.teacher-grid{display:grid;grid-template-columns:220px 1fr;gap:28px;align-items:center;background:#fff;border:1px solid #d8e4f0;border-radius:20px;padding:28px;box-shadow:0 12px 34px rgba(8,38,77,.06)}.teacher-monogram{height:200px;border-radius:18px;background:linear-gradient(145deg,#dff4f5,#dce9fb);display:grid;place-items:center;color:#174f91;font-size:76px;font-weight:900}.teacher-bio h3{font-size:25px;color:#08264d;margin:0 0 8px}.teacher-bio p,.teacher-bio li{color:#60748b}.teacher-bio ul{padding-left:20px}.format-strip{margin-top:22px;background:#fff;border:1px solid #d8e4f0;border-radius:18px;padding:22px}.format-strip h3{margin:0 0 14px;color:#08264d}.format-items{display:flex;gap:10px;flex-wrap:wrap}.format-items span{background:#eaf3ff;border-radius:999px;padding:9px 13px;color:#174f91;font-size:13px;font-weight:700}.method-note{margin-top:16px;padding:17px 20px;border-left:4px solid #ffc857;background:#fff;border-radius:0 12px 12px 0;color:#60748b}.method-note strong{color:#08264d}@media(max-width:700px){.teacher-grid{grid-template-columns:1fr}.teacher-monogram{height:130px}.format-items{display:grid;grid-template-columns:1fr 1fr}}
 
 /* ===== Nhiều trang: menu, tiêu đề trang, breadcrumb, hashtag, liên kết nội bộ ===== */
-.navlinks a.active:not([href="/khoa-hoc"]){color:var(--bright);font-weight:800;box-shadow:inset 0 -3px 0 var(--bright)}
+.navlinks a.active:not([href="/khoa-hoc-tieng-anh-giao-tiep-bien-hoa"]){color:var(--bright);font-weight:800;box-shadow:inset 0 -3px 0 var(--bright)}
 .page-hero{background:radial-gradient(circle at 80% 0,#1d5592 0,transparent 40%),linear-gradient(125deg,#061c39,#0b3261 60%,#123f72);color:#fff;padding:30px 0 28px}
 .page-hero h1{font-size:clamp(27px,4vw,44px);line-height:1.18;letter-spacing:-.8px;margin:12px 0 10px;max-width:860px}
 .page-hero p{max-width:780px;margin:0;color:#d6e6fa}

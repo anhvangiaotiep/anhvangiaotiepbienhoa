@@ -19,13 +19,13 @@ Có thể bấm chạy tay ở tab *Actions → Build website → Run workflow*.
 ## Các loại trang
 | Loại trang | Đường dẫn | Số trang |
 |---|---|---|
-| Tab chính | `/`, `/khoa-hoc`, `/thay-tran`, `/danh-gia`, `/thu-vien-hoc`, `/bach-khoa-tieng-anh`, `/flashcards`, `/quiz`, `/ngu-phap-12-thi`, `/kiem-tra-trinh-do`, `/goc-tieng-anh`, `/tieng-anh-vui-nhon`, `/bai-viet`, `/hoi-dap`, `/lien-he` | 15 |
-| Từng khóa học | `/khoa-hoc-<tên-khóa>` | 16 |
-| Từng chuyên mục thư viện | `/thu-vien-hoc-<chuyên-mục>` | 10 |
-| Từng bài Góc tiếng Anh | `/goc-tieng-anh-<tên-bài>` | 100 |
-| Bài viết hằng ngày | `/bv-YYYY-MM-DD-<tên-bài>` | theo `bai-viet.txt` |
+| Tab chính | `/`, `/khoa-hoc-tieng-anh-giao-tiep-bien-hoa`, `/thay-tran-tieng-anh-giao-tiep-bien-hoa`, `/danh-gia-tieng-anh-giao-tiep-bien-hoa`, `/thu-vien-hoc-tieng-anh-giao-tiep-bien-hoa`, `/bach-khoa-tieng-anh-tieng-anh-giao-tiep-bien-hoa`, `/flashcards-tieng-anh-giao-tiep-bien-hoa`, `/quiz-tieng-anh-giao-tiep-bien-hoa`, `/ngu-phap-12-thi-tieng-anh-giao-tiep-bien-hoa`, `/kiem-tra-trinh-do-tieng-anh-giao-tiep-bien-hoa`, `/goc-tieng-anh-tieng-anh-giao-tiep-bien-hoa`, `/tieng-anh-vui-nhon-tieng-anh-giao-tiep-bien-hoa`, `/bai-viet-tieng-anh-giao-tiep-bien-hoa`, `/hoi-dap-tieng-anh-giao-tiep-bien-hoa`, `/lien-he-tieng-anh-giao-tiep-bien-hoa` | 15 |
+| Từng khóa học | `/khoa-hoc-<tên-khóa>-tieng-anh-giao-tiep-bien-hoa` | 16 |
+| Từng chuyên mục thư viện | `/thu-vien-hoc-<chuyên-mục>-tieng-anh-giao-tiep-bien-hoa` | 10 |
+| Từng bài Góc tiếng Anh | `/goc-tieng-anh-<tên-bài>-tieng-anh-giao-tiep-bien-hoa` | 100 |
+| Bài viết hằng ngày | `/bv-YYYY-MM-DD-<tên-bài>-tieng-anh-giao-tiep-bien-hoa` | theo `bai-viet.txt` |
 
-Đường dẫn cũ dạng thư mục (`/khoa-hoc/<tên>`) được chuyển hướng 301 sang dạng mới bằng `_redirects`.
+Mọi đường dẫn (trừ trang chủ) kết thúc bằng `-tieng-anh-giao-tiep-bien-hoa` (đặt ở `slug.js` và `build_posts.py`). Đường dẫn cũ được chuyển hướng 301 sang đường dẫn mới bằng `_redirects`.
 
 ## Sửa SEO của một tab
 Sửa `title`, `description`, `keywords`, `hashtags`, `h1`, `intro` trong **`site.config.js`** rồi commit. GitHub tự dựng lại.

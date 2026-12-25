@@ -1,5 +1,9 @@
 # Nhật ký tối ưu SEO/AEO – Anh Văn Giao Tiếp Biên Hòa
 
+## 2026-12-25 — Đổi đường dẫn
+- Thêm hậu tố `-tieng-anh-giao-tiep-bien-hoa` vào đường dẫn của mọi trang (trừ trang chủ).
+- Đường dẫn cũ được chuyển hướng 301 trong `_redirects`.
+
 ## 2026-12-20 — Tách website thành nhiều trang
 - Mỗi tab có đường dẫn, title, description, keywords, hashtag, canonical, Open Graph, Twitter Card, breadcrumb và JSON-LD riêng (cấu hình trong `src/site.config.js`).
 - Thêm trang riêng cho 16 khóa học, 10 chuyên mục thư viện và 100 bài Góc tiếng Anh (tổng 140 trang được sinh tự động).
