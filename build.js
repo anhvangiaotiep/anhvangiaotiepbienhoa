@@ -282,6 +282,8 @@ fs.writeFileSync(path.join(ROOT, 'sitemap.xml'),
   '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   urls.map(u => `  <url><loc>${O}${u.loc === '/' ? '/' : u.loc}</loc><lastmod>${u.lastmod}</lastmod></url>`).join('\n') + '\n</urlset>\n');
 
+fs.writeFileSync(path.join(ROOT, 'sitemap.txt'), urls.map(u => O + u.loc).join('\n') + '\n');
+
 // ---------- 6b. _redirects: đường dẫn cũ (chưa có hậu tố, kể cả dạng thư mục /khoa-hoc/x) → đường dẫn mới, 301 ----------
 const redirects = [];
 for (const u of [...manifest.map(m => m.path), ...cfg.pages.filter(p => p.external).map(p => p.path), ...posts.map(p => p.loc)]) {
