@@ -32,6 +32,12 @@ const year = new Date().getFullYear();
 const courses = load('courses-data.js', 'courseInfo');
 const topics = load('topics-data.js', 'topics');
 const articles = load('articles-data.js', 'articleData');
+const deep = load('deep-articles.js', 'deepArticles');
+for (const t of Object.keys(deep)) {
+  const a = articles.find(x => x.title === t);
+  if (!a) throw new Error('Không tìm thấy bài: ' + t);
+  Object.assign(a, deep[t]);
+}
 
 // ---- kiểm tra slug không trùng (trình duyệt và build phải sinh cùng đường dẫn)
 for (const [name, list] of [['khóa học', courses.map(c => c[0])], ['chuyên mục', Object.values(topics).map(t => t.title)], ['bài viết', articles.map(a => a.title)]]) {
@@ -232,7 +238,7 @@ articles.forEach((a, i) => {
   const slug = slugify(a.title) + SUF, pth = '/goc-tieng-anh-' + slug;
   const p = {
     path: pth, nav: a.title, ogType: 'article',
-    title: clip(`${a.title} | Góc Tiếng Anh BINEC`, 66), description: clip(a.description, 158),
+    title: a.seoTitle || clip(`${a.title} | Góc Tiếng Anh BINEC`, 66), description: clip(a.description, 158),
     keywords: String(a.keywords).split(/,\s*/).filter(Boolean), hashtags: String(a.hashtags).split(/\s+/).filter(Boolean),
     h1: a.title, intro: a.description,
     crumbs: [{ name: 'Trang chủ', path: '/' }, { name: 'Góc tiếng Anh', path: '/goc-tieng-anh-tieng-anh-giao-tiep-bien-hoa' }, { name: a.title, path: pth }],
@@ -247,7 +253,7 @@ articles.forEach((a, i) => {
   const main = pageHero(p, p.crumbs) + `
 <section class="article-page"><div class="wrap article-wrap"><article class="prose">
 <p class="article-cat"><a href="/goc-tieng-anh-tieng-anh-giao-tiep-bien-hoa">Góc tiếng Anh</a> · ${esc(a.category)}</p>
-${paragraphs(a.content).map(x => `<p>${esc(x)}</p>`).join('\n')}
+${a.html || paragraphs(a.content).map(x => `<p>${esc(x)}</p>`).join('\n')}
 <div class="article-tags"><b>Từ khóa:</b> ${p.keywords.map(esc).join(', ')}</div>
 <nav class="article-nav" aria-label="Bài trước và bài sau">${prev ? `<a href="/goc-tieng-anh-${slugify(prev.title)}${SUF}">← ${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a href="/goc-tieng-anh-${slugify(next.title)}${SUF}">${esc(next.title)} →</a>` : '<span></span>'}</nav>
 </article>
